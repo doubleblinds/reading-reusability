@@ -1,0 +1,245 @@
+{
+  "part1": {
+    "sub": {
+      "kind": "sub",
+      "right": 784,
+      "cards": 784,
+      "orderGap": 1.001211742318125,
+      "flipGap": 2.1013927587211597e-15,
+      "DIFF": 0.9999988430986192,
+      "SUM": -0.00020649060344071145,
+      "kept": 81,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 3
+        },
+        {
+          "length": 2.1,
+          "units": 3
+        },
+        {
+          "length": 2.2,
+          "units": 3
+        },
+        {
+          "length": 2.3,
+          "units": 3
+        },
+        {
+          "length": 2.4,
+          "units": 3
+        },
+        {
+          "length": 2.5,
+          "units": 3
+        },
+        {
+          "length": 2.6,
+          "units": 3
+        },
+        {
+          "length": 2.7,
+          "units": 3
+        },
+        {
+          "length": 2.9,
+          "units": 3
+        },
+        {
+          "length": 3.1,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.4,
+          "units": 3
+        },
+        {
+          "length": 3.7,
+          "units": 3
+        },
+        {
+          "length": 3.9,
+          "units": 3
+        },
+        {
+          "length": 4.2,
+          "units": 3
+        },
+        {
+          "length": 4.6,
+          "units": 3
+        },
+        {
+          "length": 5.0,
+          "units": 3
+        },
+        {
+          "length": 5.5,
+          "units": 3
+        },
+        {
+          "length": 6.1,
+          "units": 3
+        },
+        {
+          "length": 6.9,
+          "units": 3
+        },
+        {
+          "length": 7.8,
+          "units": 3
+        },
+        {
+          "length": 9.1,
+          "units": 3
+        },
+        {
+          "length": 11.0,
+          "units": 3
+        },
+        {
+          "length": 13.7,
+          "units": 3
+        },
+        {
+          "length": 18.3,
+          "units": 3
+        },
+        {
+          "length": 27.5,
+          "units": 3
+        },
+        {
+          "length": 55.2,
+          "units": 3
+        }
+      ]
+    },
+    "add": {
+      "kind": "add",
+      "right": 784,
+      "cards": 784,
+      "orderGap": 0.0,
+      "flipGap": 0.9589928328886209,
+      "DIFF": -0.0002064906600002724,
+      "SUM": 0.9999991170045287,
+      "kept": 81,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 3
+        },
+        {
+          "length": 2.1,
+          "units": 3
+        },
+        {
+          "length": 2.2,
+          "units": 3
+        },
+        {
+          "length": 2.3,
+          "units": 3
+        },
+        {
+          "length": 2.4,
+          "units": 3
+        },
+        {
+          "length": 2.5,
+          "units": 3
+        },
+        {
+          "length": 2.6,
+          "units": 3
+        },
+        {
+          "length": 2.7,
+          "units": 3
+        },
+        {
+          "length": 2.9,
+          "units": 3
+        },
+        {
+          "length": 3.1,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.4,
+          "units": 3
+        },
+        {
+          "length": 3.7,
+          "units": 3
+        },
+        {
+          "length": 3.9,
+          "units": 3
+        },
+        {
+          "length": 4.2,
+          "units": 3
+        },
+        {
+          "length": 4.6,
+          "units": 3
+        },
+        {
+          "length": 5.0,
+          "units": 3
+        },
+        {
+          "length": 5.5,
+          "units": 3
+        },
+        {
+          "length": 6.1,
+          "units": 3
+        },
+        {
+          "length": 6.9,
+          "units": 3
+        },
+        {
+          "length": 7.8,
+          "units": 3
+        },
+        {
+          "length": 9.1,
+          "units": 3
+        },
+        {
+          "length": 11.0,
+          "units": 3
+        },
+        {
+          "length": 13.7,
+          "units": 3
+        },
+        {
+          "length": 18.3,
+          "units": 3
+        },
+        {
+          "length": 27.5,
+          "units": 3
+        },
+        {
+          "length": 55.2,
+          "units": 3
+        }
+      ]
+    },
+    "fails": []
+  }
+}

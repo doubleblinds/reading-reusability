@@ -1,0 +1,110 @@
+test 7b start
+snapshots 25 close 0.112200
+fit check passed
+seed 401 scales 0.284460 0.281802 0.752244
+train A 401
+done A 401 N50 3000 P 8/194@2250
+train B 401
+done B 401 N50 30 P 0/194@0
+train C 401
+done C 401 N50 150 P 8/194@50
+train D 401
+done D 401 N50 200 P 6/194@50
+seed 402 scales 0.283109 0.285160 0.757473
+train A 402
+done A 402 N50 2750 P 5/192@5
+train B 402
+done B 402 N50 30 P 0/192@0
+train C 402
+done C 402 N50 150 P 4/192@0
+train D 402
+done D 402 N50 250 P 7/192@20
+seed 403 scales 0.277777 0.284215 0.725854
+train A 403
+done A 403 N50 3000 P 8/192@2000
+train B 403
+done B 403 N50 30 P 0/192@0
+train C 403
+done C 403 N50 150 P 6/192@30
+train D 403
+done D 403 N50 200 P 9/192@100
+seed 404 scales 0.284470 0.296381 0.749673
+train A 404
+done A 404 N50 2750 P 6/184@30
+train B 404
+done B 404 N50 30 P 0/184@0
+train C 404
+done C 404 N50 150 P 5/184@75
+train D 404
+done D 404 N50 200 P 5/184@1
+seed 405 scales 0.287513 0.280592 0.768367
+train A 405
+done A 405 N50 2750 P 6/196@150
+train B 405
+done B 405 N50 30 P 0/196@0
+train C 405
+done C 405 N50 150 P 9/196@75
+train D 405
+done D 405 N50 200 P 6/196@20
+seed 406 scales 0.286935 0.281952 0.753044
+train A 406
+done A 406 N50 2750 P 6/192@1250
+train B 406
+done B 406 N50 30 P 0/192@0
+train C 406
+done C 406 N50 150 P 7/192@75
+train D 406
+done D 406 N50 200 P 4/192@10
+seed 407 scales 0.279762 0.286643 0.750480
+train A 407
+done A 407 N50 3000 P 9/184@10
+train B 407
+done B 407 N50 30 P 0/184@0
+train C 407
+done C 407 N50 150 P 6/184@75
+train D 407
+done D 407 N50 200 P 9/184@2
+seed 408 scales 0.286388 0.280801 0.769287
+train A 408
+done A 408 N50 2750 P 5/192@30
+train B 408
+done B 408 N50 30 P 0/192@0
+train C 408
+done C 408 N50 150 P 3/192@50
+train D 408
+done D 408 N50 200 P 8/192@30
+arm A check mismatches 0
+part2 401 E1 n 106 step0 own 24 other 7
+part2 401 E2 n 107 step0 own 33 other 7
+part2 402 E1 n 108 step0 own 32 other 6
+part2 402 E2 n 107 step0 own 24 other 14
+part2 403 E1 n 108 step0 own 30 other 5
+part2 403 E2 n 108 step0 own 35 other 10
+part2 404 E1 n 111 step0 own 41 other 12
+part2 404 E2 n 110 step0 own 32 other 7
+part2 405 E1 n 112 step0 own 37 other 6
+part2 405 E2 n 113 step0 own 34 other 10
+part2 406 E1 n 99 step0 own 33 other 8
+part2 406 E2 n 99 step0 own 33 other 4
+part2 407 E1 n 103 step0 own 27 other 3
+part2 407 E2 n 103 step0 own 26 other 5
+part2 408 E1 n 102 step0 own 32 other 8
+part2 408 E2 n 101 step0 own 32 other 7
+part3 401 E1 B 82/107 C 65/107
+part3 401 E2 B 82/107 C 65/107
+part3 402 E1 B 87/104 C 53/104
+part3 402 E2 B 86/104 C 52/104
+part3 403 E1 B 89/110 C 54/110
+part3 403 E2 B 88/110 C 54/110
+part3 404 E1 B 85/100 C 46/100
+part3 404 E2 B 86/101 C 46/101
+part3 405 E1 B 80/99 C 40/99
+part3 405 E2 B 80/99 C 40/99
+part3 406 E1 B 80/100 C 58/100
+part3 406 E2 B 80/100 C 56/100
+part3 407 E1 B 79/98 C 41/98
+part3 407 E2 B 79/98 C 41/98
+part3 408 E1 B 86/98 C 51/98
+part3 408 E2 B 84/98 C 51/98
+marks {"1": 8, "2": 8, "3": 0, "4": 8, "5": 1, "detail": [{"seed": 401, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 3000, "B": 30, "C": 150, "D": 200}}, {"seed": 402, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 2750, "B": 30, "C": 150, "D": 250}}, {"seed": 403, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 3000, "B": 30, "C": 150, "D": 200}}, {"seed": 404, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 2750, "B": 30, "C": 150, "D": 200}}, {"seed": 405, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": true, "N50": {"A": 2750, "B": 30, "C": 150, "D": 200}}, {"seed": 406, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 2750, "B": 30, "C": 150, "D": 200}}, {"seed": 407, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 3000, "B": 30, "C": 150, "D": 200}}, {"seed": 408, "B_before_C": true, "D_by_500": true, "habit": false, "there": true, "keeps": false, "N50": {"A": 2750, "B": 30, "C": 150, "D": 200}}]}
+wrote results

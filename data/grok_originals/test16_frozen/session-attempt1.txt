@@ -1,0 +1,4 @@
+test 16 frozen base
+snapshots 25
+C5 hand-built adding 1540/1540
+stopped: C5 1540/1540

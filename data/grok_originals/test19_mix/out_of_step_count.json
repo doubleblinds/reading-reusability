@@ -1,0 +1,52 @@
+{
+ "script_sha256": "a301c4b2f9b3ddfb6177766704f96a8734e30941ed6e15de2b804b55b9135309",
+ "run_test19_sha256": "55fac19bf9e9d70ddf1b1747fb28c8d0cd81d17ad3a4bdf4d1dee75041e93983",
+ "per_seed": {
+  "401": {
+   "neurons": 128,
+   "wave": 106,
+   "out_of_step": 31
+  },
+  "402": {
+   "neurons": 128,
+   "wave": 104,
+   "out_of_step": 2
+  },
+  "403": {
+   "neurons": 128,
+   "wave": 110,
+   "out_of_step": 2
+  },
+  "404": {
+   "neurons": 128,
+   "wave": 100,
+   "out_of_step": 14
+  },
+  "405": {
+   "neurons": 128,
+   "wave": 99,
+   "out_of_step": 4
+  },
+  "406": {
+   "neurons": 128,
+   "wave": 100,
+   "out_of_step": 0
+  },
+  "407": {
+   "neurons": 128,
+   "wave": 98,
+   "out_of_step": 0
+  },
+  "408": {
+   "neurons": 128,
+   "wave": 98,
+   "out_of_step": 4
+  }
+ },
+ "wave_total": 815,
+ "out_of_step_total": 57,
+ "paper": [
+  57,
+  815
+ ]
+}

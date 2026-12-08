@@ -1,0 +1,18 @@
+Replication test - run order (package v4.1) (do not run until the protocol is locked and its hash is posted)
+
+Files (check every SHA-256 against SHA256SUMS.txt; all must sit in one folder; all need only Python 3 and NumPy):
+  run_test16b_rep.py   copy of run_test16b.py v3; only ADDER_SEEDS changed (2001-2096). Never run directly.
+  measures_v2.py       the paper's original tables-alike and held-pairs inside-gap formulas (recovered scripts)
+  run_sealed_16b.py    runs run_test16b_rep.py unchanged and seals measures.json BEFORE predictions.json and any board
+  run_test16d_v23.py   repair arms x 5 board seeds (3001-3005) + harm check; saves every body and board
+  score_replication.py re-derives every number from saved arrays, then scores R1-R5, P1-P4 and the extra
+
+1. python run_sealed_16b.py full <test16_dir> <test6_dir>   (same two folders as the original 16b run)
+     -> out_test16b_full/ with measures.json, predictions.json, results.json, log.txt, adders and screening boards.
+        log.txt must show "measures sealed before any subtraction board" ABOVE "predictions written".
+2. python run_test16d_v23.py preflight out_test16b_full      (trains nothing; post the log)
+3. python run_test16d_v23.py full out_test16b_full           (about 900 boards, roughly 3 s each)
+4. python score_replication.py out_test16b_full out_rep16d_full scores.json
+Post every log and every printed SHA-256. Do not rerun any step after seeing a result. There is no resume: a crash
+or path fix is a logged deviation with its reason and new hash, and the step restarts in a fresh output folder; the
+crashed folder is kept.

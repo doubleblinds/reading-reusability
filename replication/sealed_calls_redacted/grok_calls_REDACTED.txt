@@ -1,0 +1,11 @@
+Grok 4.7 sealed calls - December 2, 2026 (no other calls seen, per Grok)
+R1 YES
+R2 YES
+R3 YES
+R4 YES
+R5 YES
+P1 YES
+P2 YES
+P3 NO
+P4 NO
+Bonus: 26 failures

@@ -1,0 +1,11 @@
+the author's prospective predictions - December 2, 2026
+R1 YES
+R2 YES
+R3 NO
+R4 YES
+R5 YES
+P1 YES
+P2 YES
+P3 NO
+P4 YES
+Bonus: 26 failures out of approximately 92 eligible networks.

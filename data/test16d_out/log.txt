@@ -1,0 +1,116 @@
+2026-11-19 00:50:44 Test 16d v2.1 full | script sha256 84b5cbb44e46eb3ec35f2412a861f89ad82abef850a4942e8d7bca84c7625bb8 | run_test16b.py sha256 b8133f927c08ec23d3c432167a243b7c14b5148278d0fe6692069ea3f0d72c73
+2026-11-19 00:50:44 numpy 2.2.6 | python 3.10.21
+2026-11-19 00:50:44 Test 16b results.json sha256 matches 7da232771b5ad624f98a0c05174793836312168b05de4fef177caa7c0e0d0ca4
+2026-11-19 00:50:44 patients: (1602, 1605, 1607, 1631, 1638) | all Test 16b failures (secondary): [1602, 1605, 1607, 1609, 1611, 1616, 1623, 1626, 1631, 1632, 1633, 1635, 1638] | top 5 (secondary): (1636, 1622, 1610, 1644, 1642)
+2026-11-19 00:50:44 all 18 checkpoints match the Test 16b manifest (content hashes)
+2026-11-19 00:50:44 edit maths checks passed: zero edit = identity; the fix keeps every sum phase and moves the picked neurons' gap by exactly the dose; same-direction keeps every gap; main frequencies unchanged
+2026-11-19 00:50:44 mechanism 1602: readable count, score -> {'edited_share': 0.6130523361221716, 'strong_units': 85, 'none': [0, 0.0083], 'uniform90': [0, 0.0083], 'alternate45': [1, 4.7451], 'alternate90': [11, 8.0575], 'alternate135': [4, 5.7681], 'alternate180': [0, 0.0067]}
+2026-11-19 00:50:44 mechanism 1605: readable count, score -> {'edited_share': 0.6411863402841154, 'strong_units': 98, 'none': [0, 0.0016], 'uniform90': [0, 0.0016], 'alternate45': [2, 4.6519], 'alternate90': [9, 8.0004], 'alternate135': [5, 5.6842], 'alternate180': [0, 0.0014]}
+2026-11-19 00:50:44 mechanism 1607: readable count, score -> {'edited_share': 0.6316316978403232, 'strong_units': 90, 'none': [0, 0.0003], 'uniform90': [0, 0.0003], 'alternate45': [0, 4.8303], 'alternate90': [11, 8.397], 'alternate135': [6, 6.2046], 'alternate180': [0, 0.0002]}
+2026-11-19 00:50:44 mechanism 1631: readable count, score -> {'edited_share': 0.6568757466023915, 'strong_units': 96, 'none': [0, 0.0047], 'uniform90': [0, 0.0047], 'alternate45': [1, 4.9046], 'alternate90': [9, 8.2825], 'alternate135': [6, 5.9677], 'alternate180': [0, 0.0038]}
+2026-11-19 00:50:44 mechanism 1638: readable count, score -> {'edited_share': 0.6317533911828153, 'strong_units': 88, 'none': [0, 0.0051], 'uniform90': [0, 0.0051], 'alternate45': [2, 4.6746], 'alternate90': [10, 8.2192], 'alternate135': [5, 5.7187], 'alternate180': [0, 0.0045]}
+2026-11-19 00:50:44 mechanism check passed: the fix gives every patient readable frequencies (weights only, no training)
+2026-11-19 00:51:08 seed 1602: no-edit board 95 vs Test 16b 95 held cards
+2026-11-19 00:51:30 seed 1605: no-edit board 100 vs Test 16b 99 held cards
+2026-11-19 00:51:54 seed 1607: no-edit board 101 vs Test 16b 101 held cards
+2026-11-19 00:51:59 seed 1609: no-edit board 176 vs Test 16b 176 held cards
+2026-11-19 00:52:04 seed 1610: no-edit board 188 vs Test 16b 188 held cards
+2026-11-19 00:52:09 seed 1611: no-edit board 149 vs Test 16b 149 held cards
+2026-11-19 00:52:14 seed 1616: no-edit board 173 vs Test 16b 173 held cards
+2026-11-19 00:52:19 seed 1622: no-edit board 195 vs Test 16b 194 held cards
+2026-11-19 00:52:24 seed 1623: no-edit board 177 vs Test 16b 178 held cards
+2026-11-19 00:52:28 seed 1626: no-edit board 157 vs Test 16b 157 held cards
+2026-11-19 00:52:51 seed 1631: no-edit board 120 vs Test 16b 119 held cards
+2026-11-19 00:52:55 seed 1632: no-edit board 172 vs Test 16b 172 held cards
+2026-11-19 00:53:00 seed 1633: no-edit board 178 vs Test 16b 177 held cards
+2026-11-19 00:53:05 seed 1635: no-edit board 165 vs Test 16b 165 held cards
+2026-11-19 00:53:11 seed 1636: no-edit board 195 vs Test 16b 195 held cards
+2026-11-19 00:53:35 seed 1638: no-edit board 105 vs Test 16b 107 held cards
+2026-11-19 00:53:40 seed 1642: no-edit board 190 vs Test 16b 190 held cards
+2026-11-19 00:53:45 seed 1644: no-edit board 192 vs Test 16b 192 held cards
+2026-11-19 00:53:45 alternate0_1602  sub 0.492  add 0.984 (change +0.000)  same-answer 72/92  inside-gap 0.02  readable 0
+2026-11-19 00:53:45 alternate0_1605  sub 0.505  add 0.965 (change +0.000)  same-answer 92/97  inside-gap 0.00  readable 0
+2026-11-19 00:53:45 alternate0_1607  sub 0.518  add 1.000 (change +0.000)  same-answer 94/94  inside-gap 0.00  readable 0
+2026-11-19 00:53:45 alternate0_1609  sub 0.898  add 0.990 (change +0.000)  same-answer 10/95  inside-gap 0.20  readable 2
+2026-11-19 00:53:45 alternate0_1610  sub 0.969  add 0.990 (change +0.000)  same-answer 2/93  inside-gap 0.70  readable 3
+2026-11-19 00:53:45 alternate0_1611  sub 0.756  add 0.990 (change +0.000)  same-answer 44/96  inside-gap 0.09  readable 1
+2026-11-19 00:53:45 alternate0_1616  sub 0.883  add 0.980 (change +0.000)  same-answer 23/95  inside-gap 0.08  readable 0
+2026-11-19 00:53:45 alternate0_1622  sub 0.975  add 1.000 (change +0.000)  same-answer 0/99  inside-gap 0.64  readable 5
+2026-11-19 00:53:45 alternate0_1623  sub 0.889  add 1.000 (change +0.000)  same-answer 20/98  inside-gap 0.14  readable 1
+2026-11-19 00:53:45 alternate0_1626  sub 0.797  add 1.000 (change +0.000)  same-answer 16/96  inside-gap 0.16  readable 1
+2026-11-19 00:53:45 alternate0_1631  sub 0.603  add 1.000 (change +0.000)  same-answer 67/98  inside-gap 0.03  readable 0
+2026-11-19 00:53:45 alternate0_1632  sub 0.896  add 1.000 (change +0.000)  same-answer 0/91  inside-gap 0.65  readable 2
+2026-11-19 00:53:45 alternate0_1633  sub 0.899  add 0.990 (change +0.000)  same-answer 14/97  inside-gap 0.13  readable 1
+2026-11-19 00:53:45 alternate0_1635  sub 0.829  add 1.000 (change +0.000)  same-answer 34/98  inside-gap 0.07  readable 0
+2026-11-19 00:53:45 alternate0_1636  sub 0.985  add 0.995 (change +0.000)  same-answer 0/97  inside-gap 0.50  readable 6
+2026-11-19 00:53:45 alternate0_1638  sub 0.536  add 0.985 (change +0.000)  same-answer 73/95  inside-gap 0.02  readable 0
+2026-11-19 00:53:45 alternate0_1642  sub 0.964  add 0.975 (change +0.000)  same-answer 7/96  inside-gap 0.30  readable 4
+2026-11-19 00:53:45 alternate0_1644  sub 0.995  add 0.990 (change +0.000)  same-answer 1/92  inside-gap 0.31  readable 4
+2026-11-19 00:53:45 alternate135_1602 sub 0.990  add 0.984 (change +0.000)  same-answer 0/92  inside-gap 0.73  readable 4
+2026-11-19 00:53:45 alternate135_1605 sub 0.960  add 0.965 (change +0.000)  same-answer 0/97  inside-gap 0.77  readable 5
+2026-11-19 00:53:45 alternate135_1607 sub 0.990  add 1.000 (change +0.000)  same-answer 0/94  inside-gap 0.72  readable 6
+2026-11-19 00:53:45 alternate135_1631 sub 0.975  add 1.000 (change +0.000)  same-answer 1/98  inside-gap 0.72  readable 6
+2026-11-19 00:53:45 alternate135_1638 sub 1.000  add 0.969 (change -0.015)  same-answer 0/95  inside-gap 0.75  readable 5
+2026-11-19 00:53:45 alternate180_1602 sub 0.824  add 0.964 (change -0.021)  same-answer 12/92  inside-gap 0.65  readable 0
+2026-11-19 00:53:45 alternate180_1605 sub 0.793  add 0.960 (change -0.005)  same-answer 14/97  inside-gap 0.69  readable 0
+2026-11-19 00:53:45 alternate180_1607 sub 0.795  add 1.000 (change +0.000)  same-answer 21/94  inside-gap 0.62  readable 0
+2026-11-19 00:53:45 alternate180_1631 sub 0.804  add 0.995 (change -0.005)  same-answer 18/98  inside-gap 0.63  readable 0
+2026-11-19 00:53:45 alternate180_1638 sub 0.745  add 0.959 (change -0.026)  same-answer 15/95  inside-gap 0.67  readable 0
+2026-11-19 00:53:45 alternate45_1602 sub 0.984  add 0.984 (change +0.000)  same-answer 3/92  inside-gap 0.49  readable 1
+2026-11-19 00:53:45 alternate45_1605 sub 0.944  add 0.965 (change +0.000)  same-answer 4/97  inside-gap 0.50  readable 2
+2026-11-19 00:53:45 alternate45_1607 sub 1.000  add 1.000 (change +0.000)  same-answer 0/94  inside-gap 0.49  readable 0
+2026-11-19 00:53:45 alternate45_1631 sub 0.980  add 1.000 (change +0.000)  same-answer 1/98  inside-gap 0.49  readable 1
+2026-11-19 00:53:45 alternate45_1638 sub 0.985  add 0.980 (change -0.005)  same-answer 2/95  inside-gap 0.49  readable 2
+2026-11-19 00:53:45 alternate90_1602 sub 0.995  add 0.990 (change +0.005)  same-answer 0/92  inside-gap 0.75  readable 11
+2026-11-19 00:53:45 alternate90_1605 sub 0.965  add 0.965 (change +0.000)  same-answer 0/97  inside-gap 0.77  readable 9
+2026-11-19 00:53:45 alternate90_1607 sub 0.990  add 1.000 (change +0.000)  same-answer 0/94  inside-gap 0.74  readable 11
+2026-11-19 00:53:45 alternate90_1609 sub 0.985  add 0.990 (change +0.000)  same-answer 0/95  inside-gap 0.77  readable 11
+2026-11-19 00:53:45 alternate90_1610 sub 0.990  add 0.990 (change +0.000)  same-answer 1/93  inside-gap 0.85  readable 9
+2026-11-19 00:53:45 alternate90_1611 sub 0.985  add 0.990 (change +0.000)  same-answer 0/96  inside-gap 0.78  readable 11
+2026-11-19 00:53:45 alternate90_1616 sub 1.000  add 0.980 (change +0.000)  same-answer 0/95  inside-gap 0.76  readable 9
+2026-11-19 00:53:45 alternate90_1622 sub 0.985  add 1.000 (change +0.000)  same-answer 0/99  inside-gap 0.82  readable 8
+2026-11-19 00:53:45 alternate90_1623 sub 0.990  add 1.000 (change +0.000)  same-answer 0/98  inside-gap 0.78  readable 7
+2026-11-19 00:53:45 alternate90_1626 sub 0.980  add 1.000 (change +0.000)  same-answer 0/96  inside-gap 0.77  readable 11
+2026-11-19 00:53:45 alternate90_1631 sub 0.980  add 1.000 (change +0.000)  same-answer 0/98  inside-gap 0.74  readable 9
+2026-11-19 00:53:45 alternate90_1632 sub 1.000  add 1.000 (change +0.000)  same-answer 0/91  inside-gap 0.84  readable 10
+2026-11-19 00:53:45 alternate90_1633 sub 0.980  add 0.990 (change +0.000)  same-answer 0/97  inside-gap 0.74  readable 7
+2026-11-19 00:53:45 alternate90_1635 sub 0.990  add 1.000 (change +0.000)  same-answer 0/98  inside-gap 0.75  readable 7
+2026-11-19 00:53:45 alternate90_1636 sub 0.975  add 0.995 (change +0.000)  same-answer 0/97  inside-gap 0.82  readable 8
+2026-11-19 00:53:45 alternate90_1638 sub 0.995  add 0.980 (change -0.005)  same-answer 0/95  inside-gap 0.75  readable 10
+2026-11-19 00:53:45 alternate90_1642 sub 0.959  add 0.949 (change -0.025)  same-answer 0/96  inside-gap 0.80  readable 8
+2026-11-19 00:53:45 alternate90_1644 sub 0.959  add 0.984 (change -0.005)  same-answer 0/92  inside-gap 0.76  readable 10
+2026-11-19 00:53:45 noise90_1602     sub 0.430  add 0.990 (change +0.005)  same-answer 56/92  inside-gap 0.62  readable 0
+2026-11-19 00:53:45 noise90_1605     sub 0.389  add 0.970 (change +0.005)  same-answer 47/97  inside-gap 0.63  readable 0
+2026-11-19 00:53:45 noise90_1607     sub 0.518  add 1.000 (change +0.000)  same-answer 55/94  inside-gap 0.61  readable 0
+2026-11-19 00:53:45 noise90_1631     sub 0.422  add 1.000 (change +0.000)  same-answer 56/98  inside-gap 0.63  readable 0
+2026-11-19 00:53:45 noise90_1638     sub 0.480  add 0.974 (change -0.010)  same-answer 60/95  inside-gap 0.62  readable 0
+2026-11-19 00:53:45 randsign90_1602  sub 0.979  add 0.984 (change +0.000)  same-answer 3/92  inside-gap 0.53  readable 5
+2026-11-19 00:53:45 randsign90_1605  sub 0.949  add 0.965 (change +0.000)  same-answer 5/97  inside-gap 0.57  readable 6
+2026-11-19 00:53:45 randsign90_1607  sub 1.000  add 1.000 (change +0.000)  same-answer 0/94  inside-gap 0.54  readable 5
+2026-11-19 00:53:45 randsign90_1631  sub 0.985  add 1.000 (change +0.000)  same-answer 1/98  inside-gap 0.52  readable 3
+2026-11-19 00:53:45 randsign90_1638  sub 1.000  add 0.964 (change -0.020)  same-answer 0/95  inside-gap 0.48  readable 2
+2026-11-19 00:53:45 same90_1602      sub 0.513  add 0.974 (change -0.010)  same-answer 62/92  inside-gap 0.03  readable 0
+2026-11-19 00:53:45 same90_1605      sub 0.515  add 0.965 (change +0.000)  same-answer 94/97  inside-gap 0.00  readable 0
+2026-11-19 00:53:45 same90_1607      sub 0.523  add 1.000 (change +0.000)  same-answer 93/94  inside-gap 0.00  readable 0
+2026-11-19 00:53:45 same90_1631      sub 0.719  add 0.990 (change -0.010)  same-answer 52/98  inside-gap 0.03  readable 0
+2026-11-19 00:53:45 same90_1638      sub 0.577  add 0.954 (change -0.031)  same-answer 69/95  inside-gap 0.02  readable 0
+2026-11-19 00:53:45 uniform90_1602   sub 0.948  add 0.984 (change +0.000)  same-answer 0/92  inside-gap 1.02  readable 0
+2026-11-19 00:53:45 uniform90_1605   sub 0.919  add 0.965 (change +0.000)  same-answer 0/97  inside-gap 1.02  readable 0
+2026-11-19 00:53:45 uniform90_1607   sub 0.949  add 1.000 (change +0.000)  same-answer 0/94  inside-gap 1.02  readable 0
+2026-11-19 00:53:45 uniform90_1631   sub 0.940  add 1.000 (change +0.000)  same-answer 0/98  inside-gap 1.03  readable 0
+2026-11-19 00:53:45 uniform90_1638   sub 0.969  add 0.974 (change -0.010)  same-answer 0/95  inside-gap 1.01  readable 0
+2026-11-19 00:53:45 patients, fix subtraction: [0.995, 0.965, 0.99, 0.98, 0.995] | fix addition: [0.99, 0.965, 1.0, 1.0, 0.98] | addition change: [0.005, 0.0, 0.0, 0.0, -0.005]
+2026-11-19 00:53:45 patients, joint successes (sub >= 0.90 and add >= 0.95): fix 5 | random signs 5
+2026-11-19 00:53:45 patients, mean subtraction by dose: {0: 0.531, 45: 0.979, 90: 0.985, 135: 0.983, 180: 0.792}
+2026-11-19 00:53:45 controls, mean subtraction: {'no_edit': 0.531, 'uniform': 0.945, 'same': 0.569, 'noise': 0.448} | random signs 0.983 | fix 0.985
+2026-11-19 00:53:45 same-answer pairs, patients: before 398, after fix 0
+2026-11-19 00:53:45 exploratory (no mark): 180-degree dose mean subtraction 0.792
+2026-11-19 00:53:45 F1: PASS
+2026-11-19 00:53:45 F2: PASS
+2026-11-19 00:53:45 F3: FAIL
+2026-11-19 00:53:45 F4: FAIL
+2026-11-19 00:53:45 F6: PASS
+2026-11-19 00:53:45 secondary, all_16b_failures: mean subtraction before 0.731 after 0.987
+2026-11-19 00:53:45 secondary, top5: mean subtraction before 0.978 after 0.973
+2026-11-19 00:53:45 saved files: 71
+2026-11-19 00:53:45 wrote results.json

@@ -1,0 +1,212 @@
+{
+  "B": [
+    {
+      "shownRight": 586,
+      "shownN": 586,
+      "newRight": 198,
+      "newN": 198,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 194
+      },
+      "wavesOnly": {
+        "right": 198,
+        "n": 198
+      },
+      "leftoverOnly": {
+        "right": 0,
+        "n": 198
+      },
+      "kept": 112,
+      "DIFF": 0.685876861631951,
+      "SUM": 0.5369840527508212,
+      "seed": 401,
+      "nRows": 36
+    },
+    {
+      "shownRight": 587,
+      "shownN": 587,
+      "newRight": 196,
+      "newN": 197,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 192
+      },
+      "wavesOnly": {
+        "right": 197,
+        "n": 197
+      },
+      "leftoverOnly": {
+        "right": 0,
+        "n": 197
+      },
+      "kept": 111,
+      "DIFF": -0.20913636735730948,
+      "SUM": -0.4069600756293128,
+      "seed": 402,
+      "nRows": 36
+    },
+    {
+      "shownRight": 587,
+      "shownN": 587,
+      "newRight": 197,
+      "newN": 197,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 192
+      },
+      "wavesOnly": {
+        "right": 197,
+        "n": 197
+      },
+      "leftoverOnly": {
+        "right": 0,
+        "n": 197
+      },
+      "kept": 106,
+      "DIFF": -0.8419654878938801,
+      "SUM": -0.7347546724162275,
+      "seed": 403,
+      "nRows": 36
+    },
+    {
+      "shownRight": 591,
+      "shownN": 591,
+      "newRight": 189,
+      "newN": 193,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 184
+      },
+      "wavesOnly": {
+        "right": 190,
+        "n": 193
+      },
+      "leftoverOnly": {
+        "right": 2,
+        "n": 193
+      },
+      "kept": 105,
+      "DIFF": 0.20280552143030026,
+      "SUM": -0.017383526412926273,
+      "seed": 404,
+      "nRows": 36
+    },
+    {
+      "shownRight": 585,
+      "shownN": 585,
+      "newRight": 198,
+      "newN": 199,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 196
+      },
+      "wavesOnly": {
+        "right": 197,
+        "n": 199
+      },
+      "leftoverOnly": {
+        "right": 1,
+        "n": 199
+      },
+      "kept": 109,
+      "DIFF": -0.8187101855316351,
+      "SUM": -0.7312960790381744,
+      "seed": 405,
+      "nRows": 36
+    },
+    {
+      "shownRight": 587,
+      "shownN": 587,
+      "newRight": 196,
+      "newN": 197,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 192
+      },
+      "wavesOnly": {
+        "right": 196,
+        "n": 197
+      },
+      "leftoverOnly": {
+        "right": 0,
+        "n": 197
+      },
+      "kept": 106,
+      "DIFF": -0.4097951989542611,
+      "SUM": -0.7606510649593192,
+      "seed": 406,
+      "nRows": 36
+    },
+    {
+      "shownRight": 591,
+      "shownN": 591,
+      "newRight": 192,
+      "newN": 193,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 184
+      },
+      "wavesOnly": {
+        "right": 192,
+        "n": 193
+      },
+      "leftoverOnly": {
+        "right": 9,
+        "n": 193
+      },
+      "kept": 115,
+      "DIFF": 0.6666701264354534,
+      "SUM": 0.583215084267527,
+      "seed": 407,
+      "nRows": 36
+    },
+    {
+      "shownRight": 587,
+      "shownN": 587,
+      "newRight": 196,
+      "newN": 197,
+      "N50": 250,
+      "P": {
+        "share": 0.0,
+        "step": 0,
+        "signflip": 0,
+        "cards": 192
+      },
+      "wavesOnly": {
+        "right": 197,
+        "n": 197
+      },
+      "leftoverOnly": {
+        "right": 1,
+        "n": 197
+      },
+      "kept": 105,
+      "DIFF": -0.7248389361117668,
+      "SUM": -0.7572866717731411,
+      "seed": 408,
+      "nRows": 36
+    }
+  ]
+}

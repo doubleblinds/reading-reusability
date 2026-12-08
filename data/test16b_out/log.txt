@@ -1,0 +1,258 @@
+Test 16b full
+script b8133f927c08ec23d3c432167a243b7c14b5148278d0fe6692069ea3f0d72c73
+python 3.10.21 | numpy 2.2.6
+Test 16 code check, readable counts: {401: 4, 402: 0, 403: 1, 404: 3, 405: 1, 406: 0, 407: 0, 408: 2}
+C2 hand-built symmetric adder: readable count 0 -> predicted FAIL (Test 16: 101/193, a fail)
+adder seeds: evaluation seeds (1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1647, 1648)
+adder 1601: split attempts 2, addition on held cards 193/193
+adder 1602: split attempts 2, addition on held cards 190/193
+adder 1603: split attempts 8, addition on held cards 180/191
+adder 1604: split attempts 3, addition on held cards 198/198
+adder 1605: split attempts 2, addition on held cards 191/198
+adder 1606: split attempts 1, addition on held cards 198/198
+adder 1607: split attempts 20, addition on held cards 195/195
+adder 1608: split attempts 9, addition on held cards 186/191
+adder 1609: split attempts 24, addition on held cards 194/196
+adder 1610: split attempts 3, addition on held cards 192/194
+adder 1611: split attempts 3, addition on held cards 195/197
+adder 1612: split attempts 18, addition on held cards 191/195
+adder 1613: split attempts 1, addition on held cards 195/195
+adder 1614: split attempts 7, addition on held cards 197/197
+adder 1615: split attempts 3, addition on held cards 193/194
+adder 1616: split attempts 2, addition on held cards 192/196
+adder 1617: split attempts 3, addition on held cards 192/195
+adder 1618: split attempts 3, addition on held cards 197/197
+adder 1619: split attempts 13, addition on held cards 194/198
+adder 1620: split attempts 1, addition on held cards 192/194
+adder 1621: split attempts 2, addition on held cards 195/195
+adder 1622: split attempts 17, addition on held cards 200/200
+adder 1623: split attempts 2, addition on held cards 199/199
+adder 1624: split attempts 4, addition on held cards 194/199
+adder 1625: split attempts 13, addition on held cards 196/198
+adder 1626: split attempts 1, addition on held cards 197/197
+adder 1627: split attempts 2, addition on held cards 195/197
+adder 1628: split attempts 3, addition on held cards 198/198
+adder 1629: split attempts 2, addition on held cards 194/194
+adder 1630: split attempts 4, addition on held cards 195/195
+adder 1631: split attempts 14, addition on held cards 199/199
+adder 1632: split attempts 5, addition on held cards 192/192
+adder 1633: split attempts 2, addition on held cards 196/198
+adder 1634: split attempts 12, addition on held cards 194/194
+adder 1635: split attempts 4, addition on held cards 199/199
+adder 1636: split attempts 3, addition on held cards 197/198
+adder 1637: split attempts 11, addition on held cards 195/195
+adder 1638: split attempts 1, addition on held cards 193/196
+adder 1639: split attempts 1, addition on held cards 200/202
+adder 1640: split attempts 1, addition on held cards 194/195
+adder 1641: split attempts 6, addition on held cards 187/197
+adder 1642: split attempts 7, addition on held cards 192/197
+adder 1643: split attempts 22, addition on held cards 193/193
+adder 1644: split attempts 1, addition on held cards 191/193
+adder 1645: split attempts 10, addition on held cards 191/191
+adder 1646: split attempts 5, addition on held cards 192/194
+adder 1647: split attempts 10, addition on held cards 193/197
+adder 1648: split attempts 12, addition on held cards 188/196
+included (addition on held cards >= 0.95): 46 of 48: [1601, 1602, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1642, 1643, 1644, 1645, 1646, 1647, 1648]
+predictions written before any subtraction board: predictions.json 5af10e6c62560f2803b815c0bd3ce0e9caf640c399edd1ed0e6e4e0d084ab12c
+predicted fail: 11 of 46
+C3 and C5 seeds (4 lowest and 4 highest readability): [1605, 1607, 1610, 1622, 1631, 1636, 1639, 1644]
+C5 seed 1605: C5b 305 cards, C5c 305 cards
+C5 seed 1607: C5b 305 cards, C5c 305 cards
+C5 seed 1610: C5b 305 cards, C5c 305 cards
+C5 seed 1622: C5b 305 cards, C5c 305 cards
+C5 seed 1631: C5b 305 cards, C5c 305 cards
+C5 seed 1636: C5b 305 cards, C5c 305 cards
+C5 seed 1639: C5b 305 cards, C5c 305 cards
+C5 seed 1644: C5b 305 cards, C5c 305 cards
+tables unchanged by frozen board training: True
+saved networks: 126
+  adder_1601 8ed4cbd447f34c6e
+  adder_1602 b3f7c93c69d688bc
+  adder_1603 06ea31616ce1590c
+  adder_1604 9188654b33d2de1f
+  adder_1605 ac11f2386f3526c9
+  adder_1606 fa90e46f5db293e2
+  adder_1607 dbb77f1833d34fda
+  adder_1608 0c8cd28f22333e23
+  adder_1609 be7cf5995b50b519
+  adder_1610 c525b1ac82e5e0f4
+  adder_1611 f7e9e73f877a2caa
+  adder_1612 27a491c1c5e87da9
+  adder_1613 db3cf455a6625cc8
+  adder_1614 07133e961a7ab6a3
+  adder_1615 a519749220b1e958
+  adder_1616 05b36cdb5071fefe
+  adder_1617 a8edbc70d2bb95f9
+  adder_1618 cc7c05074834dc01
+  adder_1619 f6644eca676e2636
+  adder_1620 05deec438affefa1
+  adder_1621 1c52f36e85b6154e
+  adder_1622 205670099d9bfa71
+  adder_1623 3d19d194472d8c98
+  adder_1624 be7ccb9dd84d3d2b
+  adder_1625 e0214a936ddbebe5
+  adder_1626 e6178ca102a0c8e6
+  adder_1627 761448094182dec5
+  adder_1628 474acc3151fb7108
+  adder_1629 8628440435478ef9
+  adder_1630 9acc23891b461459
+  adder_1631 00c22b5f6b422438
+  adder_1632 9dac6f09a30355e2
+  adder_1633 178b23d6893cd95f
+  adder_1634 7ee579ad8307cc74
+  adder_1635 b5b7988e2cad8735
+  adder_1636 5a774c2ffac48014
+  adder_1637 a89e241e7fa90bc1
+  adder_1638 fb842d6278e84259
+  adder_1639 f312ff0019832b38
+  adder_1640 a7a85bddd31b7a43
+  adder_1641 d0708d000488ffa1
+  adder_1642 76e9344be42645d1
+  adder_1643 1e00c3e794361546
+  adder_1644 e15327892700380b
+  adder_1645 b640927c3198180e
+  adder_1646 8c0a6e7959a984d6
+  adder_1647 2e5952fe58d4574b
+  adder_1648 8b9d79f355407a15
+  c5a_1605 54218e1330512ae1
+  c5a_1607 1bdfe4016b7c69b9
+  c5a_1610 03e0f72e10a0c9b6
+  c5a_1622 ceb2fa9b2972b069
+  c5a_1631 2059c2a6d9ec6adf
+  c5a_1636 abcc5c69eaae6a6c
+  c5a_1639 28f0f375ef2887aa
+  c5a_1644 eb01904cc0df9972
+  c5b_1605 7e19ffd7b32e3dc3
+  c5b_1607 759af77375968570
+  c5b_1610 f0e9043ae9728927
+  c5b_1622 2f94a0350fb17c07
+  c5b_1631 1ee71bada99d2613
+  c5b_1636 71fb01168ab58de0
+  c5b_1639 9eebe728df93c3d6
+  c5b_1644 a35abb05eed45fe2
+  c5c_1605 549b04f140eb6bfa
+  c5c_1607 b50ccfa954ede6aa
+  c5c_1610 722424d26e6ecf62
+  c5c_1622 bc80940109df0735
+  c5c_1631 4ca9f3ae33ced4b3
+  c5c_1636 b5cb3b886e8543be
+  c5c_1639 0339fa51819c41dc
+  c5c_1644 80f0efe6622ec64f
+  open_1605 83ff6d65f02f43f5
+  open_1607 b0a6b4561deb5e43
+  open_1610 a963a09a6d067d34
+  open_1622 ef1168be39d45fe3
+  open_1631 047a2d09f6b40dfe
+  open_1636 26c8dd7d2d0dc17e
+  open_1639 3593f6b67b2d1f33
+  open_1644 af839ff85cb4a354
+  subboard_1601 4ba98767b4927d25
+  subboard_1602 d07e591cc0d0796f
+  subboard_1604 707f9e7ca3054d5e
+  subboard_1605 5504c9e5b7d1ece8
+  subboard_1606 a52663b7ff15b5b3
+  subboard_1607 67243430b165a304
+  subboard_1608 c37b40391400e9f7
+  subboard_1609 8f89f6e221e3cc67
+  subboard_1610 9efd21218dbee026
+  subboard_1611 b0e7b4990cbfa824
+  subboard_1612 950eb4f032bd1209
+  subboard_1613 edd3dae904974852
+  subboard_1614 1bab6d728bde5723
+  subboard_1615 c96ffb460abb2fb2
+  subboard_1616 7495a76c4e40ca2f
+  subboard_1617 1f5044c2fc1c7533
+  subboard_1618 fb0a9a11a096c5f0
+  subboard_1619 9aa19a8226928e33
+  subboard_1620 e1765427e3d4a7b5
+  subboard_1621 8b925a495d8c05a8
+  subboard_1622 6a9a54da52d12aab
+  subboard_1623 4de230e06d47b519
+  subboard_1624 65206d96728b305e
+  subboard_1625 0e23ec9b98907dd1
+  subboard_1626 86b9c6a1c02ecdf0
+  subboard_1627 2d97adfb04acfa72
+  subboard_1628 8682b3b4c8a9087c
+  subboard_1629 640aad18bc0fc3ef
+  subboard_1630 6d2d101b2483666a
+  subboard_1631 9cfd275f4f19d7ab
+  subboard_1632 1413ae6c697f4982
+  subboard_1633 0095846228c025cb
+  subboard_1634 96577dd93093c4f6
+  subboard_1635 dcef6d7e50817e28
+  subboard_1636 2db04c538f4ce969
+  subboard_1637 04e64568954d259e
+  subboard_1638 466a70d3c5a3f7f3
+  subboard_1639 4383d350e84750da
+  subboard_1640 9674ed3c9b86839e
+  subboard_1642 a82e9165f6133fb7
+  subboard_1643 41244ae0e0053fd9
+  subboard_1644 fe4d63431d6cee40
+  subboard_1645 9e4aededf1030345
+  subboard_1646 b68b8bf997246ac2
+  subboard_1647 20d9c7c1a66a15e9
+  subboard_1648 445592ff79b8f758
+seed 1601: readable 3 score 2.133 predict PASS | subtraction 190/193 PASS | addition 1.000 | least-squares all-cards 0.997 | shuffled 0
+seed 1602: readable 0 score 0.008 predict FAIL | subtraction 95/193 FAIL | addition 0.984 | least-squares all-cards 0.625 | shuffled 0
+seed 1604: readable 2 score 1.206 predict PASS | subtraction 186/198 PASS | addition 1.000 | least-squares all-cards 0.952 | shuffled 0
+seed 1605: readable 0 score 0.002 predict FAIL | subtraction 99/198 FAIL | addition 0.965 | least-squares all-cards 0.528 | shuffled 1
+seed 1606: readable 3 score 2.162 predict PASS | subtraction 195/198 PASS | addition 1.000 | least-squares all-cards 0.985 | shuffled 1
+seed 1607: readable 0 score 0.000 predict FAIL | subtraction 101/195 FAIL | addition 1.000 | least-squares all-cards 0.524 | shuffled 0
+seed 1608: readable 1 score 1.441 predict PASS | subtraction 185/191 PASS | addition 0.974 | least-squares all-cards 0.997 | shuffled 0
+seed 1609: readable 2 score 2.095 predict PASS | subtraction 176/196 FAIL | addition 0.990 | least-squares all-cards 0.967 | shuffled 2
+seed 1610: readable 3 score 4.298 predict PASS | subtraction 188/194 PASS | addition 0.990 | least-squares all-cards 0.997 | shuffled 0
+seed 1611: readable 1 score 0.944 predict PASS | subtraction 149/197 FAIL | addition 0.990 | least-squares all-cards 0.795 | shuffled 2
+seed 1612: readable 2 score 1.663 predict PASS | subtraction 188/195 PASS | addition 0.979 | least-squares all-cards 0.997 | shuffled 0
+seed 1613: readable 2 score 1.672 predict PASS | subtraction 190/195 PASS | addition 1.000 | least-squares all-cards 0.996 | shuffled 0
+seed 1614: readable 1 score 1.702 predict PASS | subtraction 190/197 PASS | addition 1.000 | least-squares all-cards 0.990 | shuffled 0
+seed 1615: readable 1 score 1.158 predict PASS | subtraction 184/194 PASS | addition 0.995 | least-squares all-cards 0.969 | shuffled 1
+seed 1616: readable 0 score 0.465 predict FAIL | subtraction 173/196 FAIL | addition 0.980 | least-squares all-cards 0.929 | shuffled 1
+seed 1617: readable 3 score 2.751 predict PASS | subtraction 179/195 PASS | addition 0.985 | least-squares all-cards 1.000 | shuffled 2
+seed 1618: readable 1 score 1.705 predict PASS | subtraction 192/197 PASS | addition 1.000 | least-squares all-cards 0.995 | shuffled 1
+seed 1619: readable 2 score 1.364 predict PASS | subtraction 185/198 PASS | addition 0.980 | least-squares all-cards 0.974 | shuffled 0
+seed 1620: readable 2 score 1.913 predict PASS | subtraction 193/194 PASS | addition 0.990 | least-squares all-cards 0.994 | shuffled 1
+seed 1621: readable 1 score 0.607 predict PASS | subtraction 176/195 PASS | addition 1.000 | least-squares all-cards 0.921 | shuffled 0
+seed 1622: readable 5 score 4.461 predict PASS | subtraction 194/200 PASS | addition 1.000 | least-squares all-cards 0.997 | shuffled 2
+seed 1623: readable 1 score 0.556 predict PASS | subtraction 178/199 FAIL | addition 1.000 | least-squares all-cards 0.954 | shuffled 0
+seed 1624: readable 2 score 2.012 predict PASS | subtraction 193/199 PASS | addition 0.975 | least-squares all-cards 1.000 | shuffled 1
+seed 1625: readable 0 score 0.485 predict FAIL | subtraction 182/198 PASS | addition 0.990 | least-squares all-cards 0.974 | shuffled 0
+seed 1626: readable 1 score 1.031 predict PASS | subtraction 157/197 FAIL | addition 1.000 | least-squares all-cards 0.939 | shuffled 0
+seed 1627: readable 0 score 0.780 predict FAIL | subtraction 193/197 PASS | addition 0.990 | least-squares all-cards 0.989 | shuffled 0
+seed 1628: readable 3 score 2.678 predict PASS | subtraction 190/198 PASS | addition 1.000 | least-squares all-cards 0.990 | shuffled 2
+seed 1629: readable 2 score 1.510 predict PASS | subtraction 189/194 PASS | addition 1.000 | least-squares all-cards 0.986 | shuffled 0
+seed 1630: readable 1 score 1.206 predict PASS | subtraction 188/195 PASS | addition 1.000 | least-squares all-cards 0.983 | shuffled 0
+seed 1631: readable 0 score 0.005 predict FAIL | subtraction 119/199 FAIL | addition 1.000 | least-squares all-cards 0.689 | shuffled 0
+seed 1632: readable 2 score 2.419 predict PASS | subtraction 172/192 FAIL | addition 1.000 | least-squares all-cards 0.995 | shuffled 1
+seed 1633: readable 1 score 0.863 predict PASS | subtraction 177/198 FAIL | addition 0.990 | least-squares all-cards 0.949 | shuffled 0
+seed 1634: readable 1 score 1.313 predict PASS | subtraction 191/194 PASS | addition 1.000 | least-squares all-cards 0.995 | shuffled 1
+seed 1635: readable 0 score 0.434 predict FAIL | subtraction 165/199 FAIL | addition 1.000 | least-squares all-cards 0.871 | shuffled 0
+seed 1636: readable 6 score 4.726 predict PASS | subtraction 195/198 PASS | addition 0.995 | least-squares all-cards 1.000 | shuffled 1
+seed 1637: readable 0 score 0.854 predict FAIL | subtraction 176/195 PASS | addition 1.000 | least-squares all-cards 0.960 | shuffled 0
+seed 1638: readable 0 score 0.005 predict FAIL | subtraction 107/196 FAIL | addition 0.985 | least-squares all-cards 0.622 | shuffled 1
+seed 1639: readable 0 score 0.001 predict FAIL | subtraction 190/202 PASS | addition 0.990 | least-squares all-cards 0.955 | shuffled 1
+seed 1640: readable 3 score 2.111 predict PASS | subtraction 190/195 PASS | addition 0.995 | least-squares all-cards 0.996 | shuffled 1
+seed 1642: readable 4 score 2.778 predict PASS | subtraction 190/197 PASS | addition 0.975 | least-squares all-cards 1.000 | shuffled 1
+seed 1643: readable 1 score 0.971 predict PASS | subtraction 192/193 PASS | addition 1.000 | least-squares all-cards 0.999 | shuffled 2
+seed 1644: readable 4 score 3.160 predict PASS | subtraction 192/193 PASS | addition 0.990 | least-squares all-cards 1.000 | shuffled 1
+seed 1645: readable 1 score 1.485 predict PASS | subtraction 179/191 PASS | addition 1.000 | least-squares all-cards 0.969 | shuffled 1
+seed 1646: readable 2 score 1.635 predict PASS | subtraction 182/194 PASS | addition 0.990 | least-squares all-cards 0.972 | shuffled 0
+seed 1647: readable 1 score 1.340 predict PASS | subtraction 191/197 PASS | addition 0.980 | least-squares all-cards 0.996 | shuffled 1
+seed 1648: readable 2 score 1.972 predict PASS | subtraction 195/196 PASS | addition 0.959 | least-squares all-cards 0.997 | shuffled 0
+accuracy 0.783; balanced 0.709 (real passes 33, real fails 13)
+Spearman readability vs subtraction 0.633; baselines {'B1_addition_score': 0.02373573693287784, 'B2_strong_units': 0.2397202040551085, 'B3_add_readability': 0.07765852587933911}
+Spearman readability vs least-squares fit on all cards (diagnostic, not a true ceiling) 0.812
+mean subtraction: predicted pass 0.947, predicted fail 0.737
+C3 open tables, subtraction: {1605: 0.995, 1607: 1.0, 1610: 1.0, 1622: 0.995, 1631: 1.0, 1636: 0.995, 1639: 1.0, 1644: 0.995}
+C3 open tables, addition afterwards with the adder's own board: {1605: 0.773, 1607: 0.723, 1610: 0.68, 1622: 0.835, 1631: 0.714, 1636: 0.611, 1639: 0.856, 1644: 0.798}
+C1 shuffled-wave readability score vs subtraction, Spearman 0.188 (should be near 0)
+C5a random ordered cards (score, complete mirror pairs present): {1605: (0.157, 207), 1607: (0.169, 212), 1610: (0.964, 213), 1622: (0.96, 210), 1631: (0.156, 208), 1636: (0.909, 203), 1639: (0.267, 213), 1644: (0.658, 212)}
+C5b one order of each shown pair: {1605: 0.5, 1607: 0.518, 1610: 0.881, 1622: 0.87, 1631: 0.518, 1636: 0.884, 1639: 0.594, 1644: 0.824}
+C5c both orders of half the shown pairs (same card count as C5b): {1605: 0.515, 1607: 0.503, 1610: 0.814, 1622: 0.875, 1631: 0.568, 1636: 0.944, 1639: 0.851, 1644: 0.927}
+borderline seeds (within 3 cards of 90%): [1609, 1621, 1623, 1632, 1633, 1637]
+secondary, borderline seeds left out (40 seeds): accuracy 0.875
+M1: FAIL
+M2: FAIL
+M3: PASS
+M4: PASS
+M5: PASS
+wrote results.json

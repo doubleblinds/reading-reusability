@@ -1,0 +1,29 @@
+{
+ "seed": 2036,
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "split_attempts": 7,
+ "adder_max_abs_diff": {
+  "E1": 0.04207895348787665,
+  "E2": 0.05416666453901767,
+  "b": 0.007992180358733836,
+  "W": 0.015688637409059847,
+  "c": 0.003727071671322909
+ },
+ "adder_exact": false,
+ "addition_held": [
+  200,
+  200
+ ],
+ "sub_held_retrain": [
+  192,
+  200
+ ],
+ "sub_held_original_fraction": 0.96,
+ "card_difference": 0,
+ "flag_over_3_cards": false,
+ "board_max_abs_diff": {
+  "W": 0.16054821331229852,
+  "c": 0.03948428235704604
+ }
+}

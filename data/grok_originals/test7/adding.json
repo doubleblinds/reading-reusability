@@ -1,0 +1,2226 @@
+[
+  {
+    "seed": 401,
+    "rows": [
+      {
+        "shownRight": 10,
+        "shownN": 586,
+        "newRight": 3,
+        "newN": 198,
+        "orderGap": 0.999287670049181,
+        "flipGap": 1.2257222699261996,
+        "signflip": 0,
+        "signCards": 194,
+        "seed": 401,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 111,
+        "shownN": 586,
+        "newRight": 5,
+        "newN": 198,
+        "orderGap": 1.015096526298811,
+        "flipGap": 1.025217661018802,
+        "signflip": 0,
+        "signCards": 194,
+        "seed": 401,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 523,
+        "shownN": 586,
+        "newRight": 3,
+        "newN": 198,
+        "orderGap": 0.9754255907873158,
+        "flipGap": 1.0007368244313997,
+        "signflip": 0,
+        "signCards": 194,
+        "seed": 401,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 586,
+        "shownN": 586,
+        "newRight": 198,
+        "newN": 198,
+        "orderGap": 0.012470659707001753,
+        "flipGap": 0.9823066247639822,
+        "signflip": 0,
+        "signCards": 194,
+        "seed": 401,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 106,
+      "DIFF": 0.8079039839741621,
+      "SUM": 0.9616038483892287,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 3
+        },
+        {
+          "length": 2.2,
+          "units": 6
+        },
+        {
+          "length": 2.3,
+          "units": 4
+        },
+        {
+          "length": 2.4,
+          "units": 4
+        },
+        {
+          "length": 2.5,
+          "units": 4
+        },
+        {
+          "length": 2.6,
+          "units": 1
+        },
+        {
+          "length": 2.7,
+          "units": 3
+        },
+        {
+          "length": 2.8,
+          "units": 2
+        },
+        {
+          "length": 2.9,
+          "units": 2
+        },
+        {
+          "length": 3.0,
+          "units": 6
+        },
+        {
+          "length": 3.1,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 2
+        },
+        {
+          "length": 3.3,
+          "units": 2
+        },
+        {
+          "length": 3.4,
+          "units": 2
+        },
+        {
+          "length": 3.5,
+          "units": 3
+        },
+        {
+          "length": 3.6,
+          "units": 1
+        },
+        {
+          "length": 3.7,
+          "units": 3
+        },
+        {
+          "length": 4.0,
+          "units": 6
+        },
+        {
+          "length": 4.3,
+          "units": 1
+        },
+        {
+          "length": 4.4,
+          "units": 3
+        },
+        {
+          "length": 4.5,
+          "units": 2
+        },
+        {
+          "length": 4.6,
+          "units": 2
+        },
+        {
+          "length": 4.8,
+          "units": 2
+        },
+        {
+          "length": 4.9,
+          "units": 3
+        },
+        {
+          "length": 5.4,
+          "units": 3
+        },
+        {
+          "length": 5.5,
+          "units": 1
+        },
+        {
+          "length": 6.1,
+          "units": 3
+        },
+        {
+          "length": 6.9,
+          "units": 3
+        },
+        {
+          "length": 7.1,
+          "units": 1
+        },
+        {
+          "length": 7.9,
+          "units": 3
+        },
+        {
+          "length": 9.2,
+          "units": 1
+        },
+        {
+          "length": 9.4,
+          "units": 2
+        },
+        {
+          "length": 11.2,
+          "units": 1
+        },
+        {
+          "length": 11.3,
+          "units": 1
+        },
+        {
+          "length": 11.5,
+          "units": 1
+        },
+        {
+          "length": 11.6,
+          "units": 1
+        },
+        {
+          "length": 14.6,
+          "units": 1
+        },
+        {
+          "length": 14.7,
+          "units": 1
+        },
+        {
+          "length": 14.9,
+          "units": 1
+        },
+        {
+          "length": 18.3,
+          "units": 1
+        },
+        {
+          "length": 20.1,
+          "units": 1
+        },
+        {
+          "length": 20.5,
+          "units": 2
+        },
+        {
+          "length": 21.2,
+          "units": 1
+        },
+        {
+          "length": 22.0,
+          "units": 1
+        },
+        {
+          "length": 24.2,
+          "units": 1
+        },
+        {
+          "length": 36.7,
+          "units": 1
+        },
+        {
+          "length": 37.9,
+          "units": 1
+        },
+        {
+          "length": 314.2,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 402,
+    "rows": [
+      {
+        "shownRight": 8,
+        "shownN": 587,
+        "newRight": 4,
+        "newN": 197,
+        "orderGap": 1.0099093731419015,
+        "flipGap": 1.15631210357178,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 402,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 186,
+        "shownN": 587,
+        "newRight": 0,
+        "newN": 197,
+        "orderGap": 0.9690976207569395,
+        "flipGap": 1.0041959721025107,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 402,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 531,
+        "shownN": 587,
+        "newRight": 0,
+        "newN": 197,
+        "orderGap": 0.9453053195405714,
+        "flipGap": 1.0024437344112944,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 402,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 587,
+        "shownN": 587,
+        "newRight": 197,
+        "newN": 197,
+        "orderGap": 0.011142306268355157,
+        "flipGap": 0.9781830128802285,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 402,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 104,
+      "DIFF": 0.1446946675781533,
+      "SUM": 0.14131122426231205,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 4
+        },
+        {
+          "length": 2.2,
+          "units": 4
+        },
+        {
+          "length": 2.3,
+          "units": 4
+        },
+        {
+          "length": 2.4,
+          "units": 3
+        },
+        {
+          "length": 2.5,
+          "units": 4
+        },
+        {
+          "length": 2.6,
+          "units": 6
+        },
+        {
+          "length": 2.7,
+          "units": 4
+        },
+        {
+          "length": 2.8,
+          "units": 3
+        },
+        {
+          "length": 2.9,
+          "units": 5
+        },
+        {
+          "length": 3.0,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.4,
+          "units": 3
+        },
+        {
+          "length": 3.6,
+          "units": 1
+        },
+        {
+          "length": 3.7,
+          "units": 2
+        },
+        {
+          "length": 3.9,
+          "units": 2
+        },
+        {
+          "length": 4.0,
+          "units": 1
+        },
+        {
+          "length": 4.1,
+          "units": 1
+        },
+        {
+          "length": 4.2,
+          "units": 1
+        },
+        {
+          "length": 4.3,
+          "units": 2
+        },
+        {
+          "length": 4.4,
+          "units": 1
+        },
+        {
+          "length": 4.6,
+          "units": 1
+        },
+        {
+          "length": 4.7,
+          "units": 1
+        },
+        {
+          "length": 4.8,
+          "units": 2
+        },
+        {
+          "length": 5.2,
+          "units": 2
+        },
+        {
+          "length": 5.3,
+          "units": 1
+        },
+        {
+          "length": 5.8,
+          "units": 2
+        },
+        {
+          "length": 5.9,
+          "units": 1
+        },
+        {
+          "length": 6.4,
+          "units": 1
+        },
+        {
+          "length": 6.5,
+          "units": 1
+        },
+        {
+          "length": 6.6,
+          "units": 2
+        },
+        {
+          "length": 6.7,
+          "units": 1
+        },
+        {
+          "length": 7.1,
+          "units": 1
+        },
+        {
+          "length": 7.4,
+          "units": 1
+        },
+        {
+          "length": 7.7,
+          "units": 2
+        },
+        {
+          "length": 7.9,
+          "units": 1
+        },
+        {
+          "length": 8.0,
+          "units": 2
+        },
+        {
+          "length": 8.7,
+          "units": 1
+        },
+        {
+          "length": 8.8,
+          "units": 1
+        },
+        {
+          "length": 9.1,
+          "units": 1
+        },
+        {
+          "length": 9.2,
+          "units": 1
+        },
+        {
+          "length": 10.5,
+          "units": 1
+        },
+        {
+          "length": 10.7,
+          "units": 1
+        },
+        {
+          "length": 10.9,
+          "units": 1
+        },
+        {
+          "length": 11.2,
+          "units": 1
+        },
+        {
+          "length": 11.4,
+          "units": 1
+        },
+        {
+          "length": 13.4,
+          "units": 1
+        },
+        {
+          "length": 13.6,
+          "units": 2
+        },
+        {
+          "length": 14.4,
+          "units": 1
+        },
+        {
+          "length": 17.3,
+          "units": 1
+        },
+        {
+          "length": 18.3,
+          "units": 2
+        },
+        {
+          "length": 18.6,
+          "units": 1
+        },
+        {
+          "length": 21.6,
+          "units": 1
+        },
+        {
+          "length": 22.8,
+          "units": 1
+        },
+        {
+          "length": 24.7,
+          "units": 2
+        },
+        {
+          "length": 33.6,
+          "units": 1
+        },
+        {
+          "length": 50.6,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 403,
+    "rows": [
+      {
+        "shownRight": 4,
+        "shownN": 587,
+        "newRight": 0,
+        "newN": 197,
+        "orderGap": 1.0018253525977863,
+        "flipGap": 1.2620317409205128,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 403,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 150,
+        "shownN": 587,
+        "newRight": 5,
+        "newN": 197,
+        "orderGap": 0.9757995938112493,
+        "flipGap": 1.0177945121140448,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 403,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 525,
+        "shownN": 587,
+        "newRight": 2,
+        "newN": 197,
+        "orderGap": 0.9601614980779584,
+        "flipGap": 0.9995235165533777,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 403,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 587,
+        "shownN": 587,
+        "newRight": 196,
+        "newN": 197,
+        "orderGap": 0.014067194353833674,
+        "flipGap": 0.9917833183552416,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 403,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 110,
+      "DIFF": -0.4426136088841523,
+      "SUM": -0.20608969138778085,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 5
+        },
+        {
+          "length": 2.2,
+          "units": 5
+        },
+        {
+          "length": 2.3,
+          "units": 7
+        },
+        {
+          "length": 2.4,
+          "units": 4
+        },
+        {
+          "length": 2.5,
+          "units": 1
+        },
+        {
+          "length": 2.6,
+          "units": 3
+        },
+        {
+          "length": 2.7,
+          "units": 4
+        },
+        {
+          "length": 2.8,
+          "units": 3
+        },
+        {
+          "length": 2.9,
+          "units": 2
+        },
+        {
+          "length": 3.0,
+          "units": 5
+        },
+        {
+          "length": 3.1,
+          "units": 1
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.3,
+          "units": 2
+        },
+        {
+          "length": 3.4,
+          "units": 2
+        },
+        {
+          "length": 3.5,
+          "units": 2
+        },
+        {
+          "length": 3.6,
+          "units": 1
+        },
+        {
+          "length": 3.8,
+          "units": 5
+        },
+        {
+          "length": 4.0,
+          "units": 2
+        },
+        {
+          "length": 4.1,
+          "units": 2
+        },
+        {
+          "length": 4.3,
+          "units": 1
+        },
+        {
+          "length": 4.4,
+          "units": 1
+        },
+        {
+          "length": 4.5,
+          "units": 1
+        },
+        {
+          "length": 4.6,
+          "units": 3
+        },
+        {
+          "length": 4.8,
+          "units": 1
+        },
+        {
+          "length": 5.0,
+          "units": 3
+        },
+        {
+          "length": 5.4,
+          "units": 1
+        },
+        {
+          "length": 5.5,
+          "units": 3
+        },
+        {
+          "length": 6.0,
+          "units": 1
+        },
+        {
+          "length": 6.1,
+          "units": 3
+        },
+        {
+          "length": 6.7,
+          "units": 1
+        },
+        {
+          "length": 6.8,
+          "units": 1
+        },
+        {
+          "length": 6.9,
+          "units": 2
+        },
+        {
+          "length": 7.7,
+          "units": 1
+        },
+        {
+          "length": 7.8,
+          "units": 1
+        },
+        {
+          "length": 7.9,
+          "units": 1
+        },
+        {
+          "length": 8.4,
+          "units": 1
+        },
+        {
+          "length": 8.7,
+          "units": 1
+        },
+        {
+          "length": 8.9,
+          "units": 1
+        },
+        {
+          "length": 9.1,
+          "units": 1
+        },
+        {
+          "length": 9.3,
+          "units": 1
+        },
+        {
+          "length": 9.6,
+          "units": 1
+        },
+        {
+          "length": 10.3,
+          "units": 1
+        },
+        {
+          "length": 10.9,
+          "units": 1
+        },
+        {
+          "length": 11.7,
+          "units": 1
+        },
+        {
+          "length": 12.1,
+          "units": 1
+        },
+        {
+          "length": 12.7,
+          "units": 1
+        },
+        {
+          "length": 13.7,
+          "units": 1
+        },
+        {
+          "length": 14.4,
+          "units": 1
+        },
+        {
+          "length": 15.5,
+          "units": 1
+        },
+        {
+          "length": 17.3,
+          "units": 1
+        },
+        {
+          "length": 17.5,
+          "units": 1
+        },
+        {
+          "length": 22.4,
+          "units": 1
+        },
+        {
+          "length": 22.8,
+          "units": 1
+        },
+        {
+          "length": 25.7,
+          "units": 1
+        },
+        {
+          "length": 27.5,
+          "units": 1
+        },
+        {
+          "length": 29.5,
+          "units": 1
+        },
+        {
+          "length": 60.8,
+          "units": 1
+        },
+        {
+          "length": 67.6,
+          "units": 1
+        },
+        {
+          "length": 314.2,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 404,
+    "rows": [
+      {
+        "shownRight": 15,
+        "shownN": 591,
+        "newRight": 4,
+        "newN": 193,
+        "orderGap": 1.012403949907601,
+        "flipGap": 1.2754638819280442,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 404,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 157,
+        "shownN": 591,
+        "newRight": 7,
+        "newN": 193,
+        "orderGap": 0.9693347984507984,
+        "flipGap": 0.9873512864606782,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 404,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 533,
+        "shownN": 591,
+        "newRight": 1,
+        "newN": 193,
+        "orderGap": 0.9697655026555079,
+        "flipGap": 1.0136660452248183,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 404,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 591,
+        "shownN": 591,
+        "newRight": 193,
+        "newN": 193,
+        "orderGap": 0.00928523723735191,
+        "flipGap": 0.9805711485222789,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 404,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 100,
+      "DIFF": -0.730091404263417,
+      "SUM": -0.764781891455233,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 4
+        },
+        {
+          "length": 2.2,
+          "units": 4
+        },
+        {
+          "length": 2.3,
+          "units": 3
+        },
+        {
+          "length": 2.4,
+          "units": 5
+        },
+        {
+          "length": 2.5,
+          "units": 4
+        },
+        {
+          "length": 2.6,
+          "units": 5
+        },
+        {
+          "length": 2.7,
+          "units": 4
+        },
+        {
+          "length": 2.8,
+          "units": 1
+        },
+        {
+          "length": 2.9,
+          "units": 5
+        },
+        {
+          "length": 3.0,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.3,
+          "units": 1
+        },
+        {
+          "length": 3.4,
+          "units": 3
+        },
+        {
+          "length": 3.6,
+          "units": 3
+        },
+        {
+          "length": 3.9,
+          "units": 3
+        },
+        {
+          "length": 4.2,
+          "units": 3
+        },
+        {
+          "length": 4.4,
+          "units": 1
+        },
+        {
+          "length": 4.6,
+          "units": 2
+        },
+        {
+          "length": 4.7,
+          "units": 1
+        },
+        {
+          "length": 5.0,
+          "units": 2
+        },
+        {
+          "length": 5.1,
+          "units": 2
+        },
+        {
+          "length": 5.6,
+          "units": 3
+        },
+        {
+          "length": 6.1,
+          "units": 2
+        },
+        {
+          "length": 6.4,
+          "units": 2
+        },
+        {
+          "length": 6.7,
+          "units": 2
+        },
+        {
+          "length": 7.2,
+          "units": 2
+        },
+        {
+          "length": 7.6,
+          "units": 1
+        },
+        {
+          "length": 7.7,
+          "units": 1
+        },
+        {
+          "length": 8.4,
+          "units": 1
+        },
+        {
+          "length": 8.5,
+          "units": 1
+        },
+        {
+          "length": 8.6,
+          "units": 2
+        },
+        {
+          "length": 8.8,
+          "units": 1
+        },
+        {
+          "length": 8.9,
+          "units": 1
+        },
+        {
+          "length": 9.0,
+          "units": 1
+        },
+        {
+          "length": 10.0,
+          "units": 1
+        },
+        {
+          "length": 10.1,
+          "units": 1
+        },
+        {
+          "length": 11.0,
+          "units": 1
+        },
+        {
+          "length": 11.6,
+          "units": 1
+        },
+        {
+          "length": 12.7,
+          "units": 1
+        },
+        {
+          "length": 13.7,
+          "units": 1
+        },
+        {
+          "length": 14.7,
+          "units": 1
+        },
+        {
+          "length": 17.0,
+          "units": 1
+        },
+        {
+          "length": 18.3,
+          "units": 1
+        },
+        {
+          "length": 21.2,
+          "units": 1
+        },
+        {
+          "length": 25.7,
+          "units": 1
+        },
+        {
+          "length": 26.9,
+          "units": 1
+        },
+        {
+          "length": 28.1,
+          "units": 1
+        },
+        {
+          "length": 28.8,
+          "units": 1
+        },
+        {
+          "length": 41.8,
+          "units": 1
+        },
+        {
+          "length": 314.2,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 405,
+    "rows": [
+      {
+        "shownRight": 15,
+        "shownN": 585,
+        "newRight": 5,
+        "newN": 199,
+        "orderGap": 1.0389165758368206,
+        "flipGap": 1.315905522746428,
+        "signflip": 0,
+        "signCards": 196,
+        "seed": 405,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 154,
+        "shownN": 585,
+        "newRight": 1,
+        "newN": 199,
+        "orderGap": 0.9878278620192367,
+        "flipGap": 0.9999685563888221,
+        "signflip": 0,
+        "signCards": 196,
+        "seed": 405,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 524,
+        "shownN": 585,
+        "newRight": 1,
+        "newN": 199,
+        "orderGap": 0.9496100793816326,
+        "flipGap": 1.020700677541522,
+        "signflip": 0,
+        "signCards": 196,
+        "seed": 405,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 585,
+        "shownN": 585,
+        "newRight": 191,
+        "newN": 199,
+        "orderGap": 0.0022333021180350457,
+        "flipGap": 1.005928296534083,
+        "signflip": 0,
+        "signCards": 196,
+        "seed": 405,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 99,
+      "DIFF": -0.8159857153665973,
+      "SUM": -0.9152737080737684,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 4
+        },
+        {
+          "length": 2.2,
+          "units": 4
+        },
+        {
+          "length": 2.3,
+          "units": 2
+        },
+        {
+          "length": 2.4,
+          "units": 7
+        },
+        {
+          "length": 2.5,
+          "units": 3
+        },
+        {
+          "length": 2.6,
+          "units": 5
+        },
+        {
+          "length": 2.7,
+          "units": 1
+        },
+        {
+          "length": 2.8,
+          "units": 4
+        },
+        {
+          "length": 2.9,
+          "units": 3
+        },
+        {
+          "length": 3.0,
+          "units": 1
+        },
+        {
+          "length": 3.1,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 2
+        },
+        {
+          "length": 3.4,
+          "units": 3
+        },
+        {
+          "length": 3.6,
+          "units": 3
+        },
+        {
+          "length": 3.7,
+          "units": 1
+        },
+        {
+          "length": 4.0,
+          "units": 3
+        },
+        {
+          "length": 4.1,
+          "units": 1
+        },
+        {
+          "length": 4.3,
+          "units": 4
+        },
+        {
+          "length": 4.7,
+          "units": 3
+        },
+        {
+          "length": 4.8,
+          "units": 1
+        },
+        {
+          "length": 5.1,
+          "units": 1
+        },
+        {
+          "length": 5.2,
+          "units": 3
+        },
+        {
+          "length": 5.3,
+          "units": 1
+        },
+        {
+          "length": 5.5,
+          "units": 1
+        },
+        {
+          "length": 5.9,
+          "units": 2
+        },
+        {
+          "length": 6.1,
+          "units": 2
+        },
+        {
+          "length": 6.7,
+          "units": 2
+        },
+        {
+          "length": 7.0,
+          "units": 1
+        },
+        {
+          "length": 7.1,
+          "units": 1
+        },
+        {
+          "length": 7.7,
+          "units": 1
+        },
+        {
+          "length": 7.8,
+          "units": 1
+        },
+        {
+          "length": 8.0,
+          "units": 1
+        },
+        {
+          "length": 8.2,
+          "units": 2
+        },
+        {
+          "length": 9.3,
+          "units": 1
+        },
+        {
+          "length": 9.4,
+          "units": 1
+        },
+        {
+          "length": 10.1,
+          "units": 1
+        },
+        {
+          "length": 10.9,
+          "units": 1
+        },
+        {
+          "length": 11.6,
+          "units": 1
+        },
+        {
+          "length": 12.5,
+          "units": 1
+        },
+        {
+          "length": 12.8,
+          "units": 1
+        },
+        {
+          "length": 13.0,
+          "units": 1
+        },
+        {
+          "length": 14.9,
+          "units": 1
+        },
+        {
+          "length": 15.9,
+          "units": 1
+        },
+        {
+          "length": 16.1,
+          "units": 1
+        },
+        {
+          "length": 16.3,
+          "units": 2
+        },
+        {
+          "length": 17.0,
+          "units": 1
+        },
+        {
+          "length": 22.4,
+          "units": 1
+        },
+        {
+          "length": 24.2,
+          "units": 1
+        },
+        {
+          "length": 25.2,
+          "units": 1
+        },
+        {
+          "length": 26.9,
+          "units": 1
+        },
+        {
+          "length": 39.1,
+          "units": 1
+        },
+        {
+          "length": 314.2,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 406,
+    "rows": [
+      {
+        "shownRight": 9,
+        "shownN": 587,
+        "newRight": 1,
+        "newN": 197,
+        "orderGap": 1.013797383425677,
+        "flipGap": 1.2642296583432644,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 406,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 125,
+        "shownN": 587,
+        "newRight": 1,
+        "newN": 197,
+        "orderGap": 1.0152634322639058,
+        "flipGap": 1.0349146921490373,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 406,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 530,
+        "shownN": 587,
+        "newRight": 0,
+        "newN": 197,
+        "orderGap": 0.9591958550586432,
+        "flipGap": 1.0115234078882964,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 406,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 587,
+        "shownN": 587,
+        "newRight": 197,
+        "newN": 197,
+        "orderGap": 0.002110520767997141,
+        "flipGap": 0.9913679530400377,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 406,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 100,
+      "DIFF": -0.729696883722253,
+      "SUM": -0.8659149930688743,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 3
+        },
+        {
+          "length": 2.2,
+          "units": 3
+        },
+        {
+          "length": 2.3,
+          "units": 5
+        },
+        {
+          "length": 2.4,
+          "units": 4
+        },
+        {
+          "length": 2.5,
+          "units": 7
+        },
+        {
+          "length": 2.6,
+          "units": 1
+        },
+        {
+          "length": 2.7,
+          "units": 3
+        },
+        {
+          "length": 2.8,
+          "units": 5
+        },
+        {
+          "length": 3.0,
+          "units": 4
+        },
+        {
+          "length": 3.1,
+          "units": 1
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.4,
+          "units": 4
+        },
+        {
+          "length": 3.6,
+          "units": 3
+        },
+        {
+          "length": 3.8,
+          "units": 2
+        },
+        {
+          "length": 3.9,
+          "units": 3
+        },
+        {
+          "length": 4.1,
+          "units": 2
+        },
+        {
+          "length": 4.2,
+          "units": 2
+        },
+        {
+          "length": 4.5,
+          "units": 3
+        },
+        {
+          "length": 4.6,
+          "units": 1
+        },
+        {
+          "length": 4.9,
+          "units": 1
+        },
+        {
+          "length": 5.0,
+          "units": 2
+        },
+        {
+          "length": 5.4,
+          "units": 1
+        },
+        {
+          "length": 5.5,
+          "units": 1
+        },
+        {
+          "length": 5.6,
+          "units": 1
+        },
+        {
+          "length": 6.0,
+          "units": 1
+        },
+        {
+          "length": 6.2,
+          "units": 1
+        },
+        {
+          "length": 6.4,
+          "units": 1
+        },
+        {
+          "length": 6.6,
+          "units": 1
+        },
+        {
+          "length": 7.0,
+          "units": 2
+        },
+        {
+          "length": 7.3,
+          "units": 1
+        },
+        {
+          "length": 7.5,
+          "units": 1
+        },
+        {
+          "length": 7.7,
+          "units": 2
+        },
+        {
+          "length": 8.5,
+          "units": 1
+        },
+        {
+          "length": 8.6,
+          "units": 1
+        },
+        {
+          "length": 9.1,
+          "units": 2
+        },
+        {
+          "length": 9.7,
+          "units": 1
+        },
+        {
+          "length": 10.7,
+          "units": 2
+        },
+        {
+          "length": 10.8,
+          "units": 1
+        },
+        {
+          "length": 10.9,
+          "units": 1
+        },
+        {
+          "length": 12.7,
+          "units": 1
+        },
+        {
+          "length": 13.0,
+          "units": 1
+        },
+        {
+          "length": 13.3,
+          "units": 1
+        },
+        {
+          "length": 14.4,
+          "units": 1
+        },
+        {
+          "length": 15.5,
+          "units": 1
+        },
+        {
+          "length": 17.8,
+          "units": 1
+        },
+        {
+          "length": 18.6,
+          "units": 1
+        },
+        {
+          "length": 22.0,
+          "units": 1
+        },
+        {
+          "length": 25.2,
+          "units": 1
+        },
+        {
+          "length": 27.5,
+          "units": 1
+        },
+        {
+          "length": 28.1,
+          "units": 1
+        },
+        {
+          "length": 44.9,
+          "units": 1
+        },
+        {
+          "length": 71.6,
+          "units": 1
+        },
+        {
+          "length": 314.2,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 407,
+    "rows": [
+      {
+        "shownRight": 13,
+        "shownN": 591,
+        "newRight": 2,
+        "newN": 193,
+        "orderGap": 1.0169499230217292,
+        "flipGap": 1.2069931215848635,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 407,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 149,
+        "shownN": 591,
+        "newRight": 4,
+        "newN": 193,
+        "orderGap": 1.0034592039795243,
+        "flipGap": 1.002059827652806,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 407,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 532,
+        "shownN": 591,
+        "newRight": 3,
+        "newN": 193,
+        "orderGap": 0.9512766484352354,
+        "flipGap": 1.0078806634920665,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 407,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 591,
+        "shownN": 591,
+        "newRight": 193,
+        "newN": 193,
+        "orderGap": 0.000297294707561183,
+        "flipGap": 1.0026113938779824,
+        "signflip": 0,
+        "signCards": 184,
+        "seed": 407,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 98,
+      "DIFF": -0.36302194128189685,
+      "SUM": -0.3284641596889647,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 1
+        },
+        {
+          "length": 2.1,
+          "units": 4
+        },
+        {
+          "length": 2.2,
+          "units": 5
+        },
+        {
+          "length": 2.3,
+          "units": 7
+        },
+        {
+          "length": 2.4,
+          "units": 4
+        },
+        {
+          "length": 2.5,
+          "units": 5
+        },
+        {
+          "length": 2.6,
+          "units": 1
+        },
+        {
+          "length": 2.7,
+          "units": 4
+        },
+        {
+          "length": 2.8,
+          "units": 4
+        },
+        {
+          "length": 3.0,
+          "units": 5
+        },
+        {
+          "length": 3.2,
+          "units": 3
+        },
+        {
+          "length": 3.4,
+          "units": 4
+        },
+        {
+          "length": 3.6,
+          "units": 3
+        },
+        {
+          "length": 3.9,
+          "units": 5
+        },
+        {
+          "length": 4.0,
+          "units": 1
+        },
+        {
+          "length": 4.2,
+          "units": 3
+        },
+        {
+          "length": 4.6,
+          "units": 3
+        },
+        {
+          "length": 5.0,
+          "units": 3
+        },
+        {
+          "length": 5.5,
+          "units": 2
+        },
+        {
+          "length": 5.6,
+          "units": 2
+        },
+        {
+          "length": 6.2,
+          "units": 2
+        },
+        {
+          "length": 6.3,
+          "units": 1
+        },
+        {
+          "length": 6.4,
+          "units": 1
+        },
+        {
+          "length": 7.0,
+          "units": 1
+        },
+        {
+          "length": 7.1,
+          "units": 1
+        },
+        {
+          "length": 7.2,
+          "units": 2
+        },
+        {
+          "length": 7.7,
+          "units": 1
+        },
+        {
+          "length": 7.9,
+          "units": 1
+        },
+        {
+          "length": 8.1,
+          "units": 1
+        },
+        {
+          "length": 8.2,
+          "units": 1
+        },
+        {
+          "length": 8.8,
+          "units": 1
+        },
+        {
+          "length": 9.0,
+          "units": 1
+        },
+        {
+          "length": 9.7,
+          "units": 2
+        },
+        {
+          "length": 11.1,
+          "units": 1
+        },
+        {
+          "length": 11.2,
+          "units": 1
+        },
+        {
+          "length": 12.1,
+          "units": 1
+        },
+        {
+          "length": 12.2,
+          "units": 1
+        },
+        {
+          "length": 15.1,
+          "units": 1
+        },
+        {
+          "length": 15.5,
+          "units": 1
+        },
+        {
+          "length": 15.7,
+          "units": 1
+        },
+        {
+          "length": 22.4,
+          "units": 2
+        },
+        {
+          "length": 24.7,
+          "units": 1
+        },
+        {
+          "length": 25.7,
+          "units": 1
+        },
+        {
+          "length": 136.4,
+          "units": 1
+        },
+        {
+          "length": 176.3,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  },
+  {
+    "seed": 408,
+    "rows": [
+      {
+        "shownRight": 9,
+        "shownN": 587,
+        "newRight": 5,
+        "newN": 197,
+        "orderGap": 1.0183715745198814,
+        "flipGap": 1.2850432865292338,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 408,
+        "step": 0,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 167,
+        "shownN": 587,
+        "newRight": 4,
+        "newN": 197,
+        "orderGap": 1.0168302797834563,
+        "flipGap": 1.0159771678083278,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 408,
+        "step": 250,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 540,
+        "shownN": 587,
+        "newRight": 1,
+        "newN": 197,
+        "orderGap": 0.9994583209793205,
+        "flipGap": 1.021349978738101,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 408,
+        "step": 1000,
+        "arm": "Badd"
+      },
+      {
+        "shownRight": 587,
+        "shownN": 587,
+        "newRight": 195,
+        "newN": 197,
+        "orderGap": 0.005001798389308541,
+        "flipGap": 0.9590234037884686,
+        "signflip": 0,
+        "signCards": 192,
+        "seed": 408,
+        "step": 20000,
+        "arm": "Badd"
+      }
+    ],
+    "offset": {
+      "kept": 98,
+      "DIFF": -0.7146635926984508,
+      "SUM": -0.761225575028718,
+      "lengths": [
+        {
+          "length": 2.0,
+          "units": 2
+        },
+        {
+          "length": 2.1,
+          "units": 4
+        },
+        {
+          "length": 2.2,
+          "units": 3
+        },
+        {
+          "length": 2.3,
+          "units": 4
+        },
+        {
+          "length": 2.4,
+          "units": 3
+        },
+        {
+          "length": 2.5,
+          "units": 5
+        },
+        {
+          "length": 2.6,
+          "units": 2
+        },
+        {
+          "length": 2.7,
+          "units": 2
+        },
+        {
+          "length": 2.8,
+          "units": 5
+        },
+        {
+          "length": 2.9,
+          "units": 2
+        },
+        {
+          "length": 3.0,
+          "units": 2
+        },
+        {
+          "length": 3.1,
+          "units": 3
+        },
+        {
+          "length": 3.2,
+          "units": 1
+        },
+        {
+          "length": 3.3,
+          "units": 2
+        },
+        {
+          "length": 3.4,
+          "units": 2
+        },
+        {
+          "length": 3.5,
+          "units": 1
+        },
+        {
+          "length": 3.6,
+          "units": 2
+        },
+        {
+          "length": 3.8,
+          "units": 4
+        },
+        {
+          "length": 4.0,
+          "units": 3
+        },
+        {
+          "length": 4.1,
+          "units": 1
+        },
+        {
+          "length": 4.2,
+          "units": 2
+        },
+        {
+          "length": 4.3,
+          "units": 1
+        },
+        {
+          "length": 4.4,
+          "units": 1
+        },
+        {
+          "length": 4.5,
+          "units": 1
+        },
+        {
+          "length": 4.6,
+          "units": 1
+        },
+        {
+          "length": 4.8,
+          "units": 1
+        },
+        {
+          "length": 4.9,
+          "units": 1
+        },
+        {
+          "length": 5.0,
+          "units": 1
+        },
+        {
+          "length": 5.3,
+          "units": 1
+        },
+        {
+          "length": 5.4,
+          "units": 1
+        },
+        {
+          "length": 5.5,
+          "units": 1
+        },
+        {
+          "length": 5.8,
+          "units": 1
+        },
+        {
+          "length": 6.0,
+          "units": 1
+        },
+        {
+          "length": 6.3,
+          "units": 2
+        },
+        {
+          "length": 6.4,
+          "units": 1
+        },
+        {
+          "length": 6.9,
+          "units": 1
+        },
+        {
+          "length": 7.0,
+          "units": 1
+        },
+        {
+          "length": 7.2,
+          "units": 2
+        },
+        {
+          "length": 7.3,
+          "units": 1
+        },
+        {
+          "length": 8.2,
+          "units": 1
+        },
+        {
+          "length": 8.3,
+          "units": 1
+        },
+        {
+          "length": 8.4,
+          "units": 1
+        },
+        {
+          "length": 9.7,
+          "units": 2
+        },
+        {
+          "length": 10.1,
+          "units": 2
+        },
+        {
+          "length": 12.0,
+          "units": 2
+        },
+        {
+          "length": 12.1,
+          "units": 1
+        },
+        {
+          "length": 12.5,
+          "units": 2
+        },
+        {
+          "length": 15.7,
+          "units": 2
+        },
+        {
+          "length": 16.1,
+          "units": 1
+        },
+        {
+          "length": 18.3,
+          "units": 1
+        },
+        {
+          "length": 21.6,
+          "units": 1
+        },
+        {
+          "length": 23.3,
+          "units": 1
+        },
+        {
+          "length": 24.7,
+          "units": 1
+        },
+        {
+          "length": 26.3,
+          "units": 1
+        },
+        {
+          "length": 28.1,
+          "units": 1
+        },
+        {
+          "length": 57.9,
+          "units": 1
+        },
+        {
+          "length": 314.2,
+          "units": 1
+        }
+      ]
+    },
+    "reached": true
+  }
+]

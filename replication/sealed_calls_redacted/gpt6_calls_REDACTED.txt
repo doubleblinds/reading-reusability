@@ -1,0 +1,11 @@
+GPT-6.2 prospective predictions - December 2, 2026 (written after seeing the author's calls; not blind to them)
+R1 YES
+R2 YES
+R3 NO
+R4 NO
+R5 YES
+P1 YES
+P2 NO
+P3 NO
+P4 NO
+Bonus: 27 failures

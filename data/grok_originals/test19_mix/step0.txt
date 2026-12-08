@@ -1,0 +1,13 @@
+STEP 0. Prior work, written before the training code ran.
+
+Searches:
+1. continual learning frozen backbone trainable adapters new neurons subtract addition rehearsal 2023 2024 2025
+2. "parameter isolation" continual learning new modules frozen feature extractor side network 2018..2025
+3. Serra Hard Attention to the Task continual learning 2018 freeze units new capacity
+4. Progressive Neural Networks columns frozen lateral connections Rusu follow-up "new neurons" modular continual learning Douillard DyTox 2022
+5. interleaved training rehearsal old task new task "experience replay" Chaudhry 2019 tiny episodic memories continual learning paper
+
+Three closest papers that are not on the already-known list:
+1. Gao, Dong, He, Wang & Gong 2024, "Beyond Prompt Learning: Continual Adapter for Efficient Rehearsal-Free Continual Learning" (ECCV, arXiv:2407.10281). They freeze adapter weights already learned and extend the adapter with new weights for each new task, while the pretrained backbone stays frozen.
+2. Serrà, Surís, Miron & Karatzoglou 2018, "Overcoming Catastrophic Forgetting with Hard Attention to the Task" (ICML, arXiv:1801.01423). A hard mask learned with each task keeps units used by earlier tasks nearly frozen and leaves the other units free for the new task.
+3. Chaudhry, Rohrbach, Elhoseiny, Ajanthan, Dokania, Torr & Ranzato 2019, "On Tiny Episodic Memories in Continual Learning" (arXiv:1902.10486). While learning a new task they also train on stored examples of earlier tasks, and joint training on that memory beat methods built for continual learning.

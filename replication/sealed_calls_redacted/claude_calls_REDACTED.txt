@@ -1,0 +1,12 @@
+Claude Opus 5.5 sealed calls - replication test - written 2026-12-02 after the author's calls, before any run
+R1 YES
+R2 YES
+R3 YES
+R4 YES
+R5 YES
+P1 YES
+P2 NO
+P3 NO
+P4 NO
+Bonus: 25 failures
+Note: R2 and R3 are my least confident calls (near-miss patients limit the average gain).

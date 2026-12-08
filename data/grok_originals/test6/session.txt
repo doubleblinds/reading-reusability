@@ -1,0 +1,70 @@
+part 1
+sub {"right": 784, "orderGap": 1.001211742318125, "flipGap": 2.1013927587211597e-15, "DIFF": 0.9999988430986192, "SUM": -0.00020649060344071145, "kept": 81}
+add {"right": 784, "orderGap": 0.0, "flipGap": 0.9589928328886209, "DIFF": -0.0002064906600002724, "SUM": 0.9999991170045287, "kept": 81}
+gauge PASS
+part 2 frac 0.75
+start 401
+seed 401 step 1 loss 13.090247 0s
+seed 401 step 1000 loss 0.013079 2s
+seed 401 step 5000 loss 0.000501 13s
+seed 401 step 10000 loss 0.000009 26s
+seed 401 step 15000 loss 0.000004 38s
+seed 401 step 20000 loss 0.000012 51s
+done 401 in 57s attempts 1
+start 402
+seed 402 step 1 loss 11.592555 0s
+seed 402 step 1000 loss 0.013171 2s
+seed 402 step 5000 loss 0.000449 13s
+seed 402 step 10000 loss 0.000014 25s
+seed 402 step 15000 loss 0.000011 37s
+seed 402 step 20000 loss 0.000008 49s
+done 402 in 55s attempts 1
+start 403
+seed 403 step 1 loss 12.561484 0s
+seed 403 step 1000 loss 0.013343 2s
+seed 403 step 5000 loss 0.000451 12s
+seed 403 step 10000 loss 0.000015 24s
+seed 403 step 15000 loss 0.000008 36s
+seed 403 step 20000 loss 0.000006 48s
+done 403 in 54s attempts 3
+start 404
+seed 404 step 1 loss 11.037834 0s
+seed 404 step 1000 loss 0.013042 2s
+seed 404 step 5000 loss 0.000345 13s
+seed 404 step 10000 loss 0.000008 26s
+seed 404 step 15000 loss 0.000006 39s
+seed 404 step 20000 loss 0.000002 52s
+done 404 in 58s attempts 3
+start 405
+seed 405 step 1 loss 12.456245 0s
+seed 405 step 1000 loss 0.013164 2s
+seed 405 step 5000 loss 0.000475 12s
+seed 405 step 10000 loss 0.000010 24s
+seed 405 step 15000 loss 0.000009 36s
+seed 405 step 20000 loss 0.000015 48s
+done 405 in 54s attempts 12
+start 406
+seed 406 step 1 loss 11.881196 0s
+seed 406 step 1000 loss 0.013083 2s
+seed 406 step 5000 loss 0.000577 12s
+seed 406 step 10000 loss 0.000033 24s
+seed 406 step 15000 loss 0.000009 36s
+seed 406 step 20000 loss 0.000008 48s
+done 406 in 54s attempts 4
+start 407
+seed 407 step 1 loss 12.621070 0s
+seed 407 step 1000 loss 0.013219 2s
+seed 407 step 5000 loss 0.000526 13s
+seed 407 step 10000 loss 0.000063 25s
+seed 407 step 15000 loss 0.000002 37s
+seed 407 step 20000 loss 0.000002 49s
+done 407 in 55s attempts 1
+start 408
+seed 408 step 1 loss 11.454707 0s
+seed 408 step 1000 loss 0.012964 2s
+seed 408 step 5000 loss 0.000424 12s
+seed 408 step 10000 loss 0.000067 24s
+seed 408 step 15000 loss 0.000006 37s
+seed 408 step 20000 loss 0.000003 49s
+done 408 in 55s attempts 10
+verdict {"learned": 8, "mark2": "yes, 8 of 8", "mark3": "no, 2 of 8", "mark4": "no, 0 of 8", "counts": {"m2": 8, "m3": 2, "m4": 0}, "detail": [{"seed": 401, "N50": 3000, "F": 6000, "yes2": true, "yes3": false, "yes4": false}, {"seed": 402, "N50": 2750, "F": 6000, "yes2": true, "yes3": false, "yes4": false}, {"seed": 403, "N50": 3000, "F": 6000, "yes2": true, "yes3": false, "yes4": false}, {"seed": 404, "N50": 2750, "F": 6000, "yes2": true, "yes3": true, "yes4": false}, {"seed": 405, "N50": 2750, "F": 6000, "yes2": true, "yes3": false, "yes4": false}, {"seed": 406, "N50": 2750, "F": 6000, "yes2": true, "yes3": true, "yes4": false}, {"seed": 407, "N50": 3000, "F": 6000, "yes2": true, "yes3": false, "yes4": false}, {"seed": 408, "N50": 2750, "F": 6000, "yes2": true, "yes3": false, "yes4": false}]}

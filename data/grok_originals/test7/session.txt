@@ -1,0 +1,171 @@
+test 7 start
+split 401 shown 305 held 101
+split 402 shown 305 held 101
+split 403 shown 305 held 101
+split 404 shown 305 held 101
+split 405 shown 305 held 101
+split 406 shown 305 held 101
+split 407 shown 305 held 101
+split 408 shown 305 held 101
+adding 401
+Badd seed 401 add step 1 0s
+Badd seed 401 add step 5000 18s
+Badd seed 401 add step 10000 35s
+Badd seed 401 add step 15000 51s
+Badd seed 401 add step 20000 68s
+adding 401 reached True new 198/198
+adding 402
+Badd seed 402 add step 1 0s
+Badd seed 402 add step 5000 17s
+Badd seed 402 add step 10000 34s
+Badd seed 402 add step 15000 52s
+Badd seed 402 add step 20000 69s
+adding 402 reached True new 197/197
+adding 403
+Badd seed 403 add step 1 0s
+Badd seed 403 add step 5000 18s
+Badd seed 403 add step 10000 35s
+Badd seed 403 add step 15000 53s
+Badd seed 403 add step 20000 70s
+adding 403 reached True new 196/197
+adding 404
+Badd seed 404 add step 1 0s
+Badd seed 404 add step 5000 17s
+Badd seed 404 add step 10000 34s
+Badd seed 404 add step 15000 52s
+Badd seed 404 add step 20000 70s
+adding 404 reached True new 193/193
+adding 405
+Badd seed 405 add step 1 0s
+Badd seed 405 add step 5000 17s
+Badd seed 405 add step 10000 35s
+Badd seed 405 add step 15000 52s
+Badd seed 405 add step 20000 69s
+adding 405 reached True new 191/199
+adding 406
+Badd seed 406 add step 1 0s
+Badd seed 406 add step 5000 18s
+Badd seed 406 add step 10000 35s
+Badd seed 406 add step 15000 53s
+Badd seed 406 add step 20000 71s
+adding 406 reached True new 197/197
+adding 407
+Badd seed 407 add step 1 0s
+Badd seed 407 add step 5000 18s
+Badd seed 407 add step 10000 36s
+Badd seed 407 add step 15000 53s
+Badd seed 407 add step 20000 71s
+adding 407 reached True new 193/193
+adding 408
+Badd seed 408 add step 1 0s
+Badd seed 408 add step 5000 17s
+Badd seed 408 add step 10000 35s
+Badd seed 408 add step 15000 53s
+Badd seed 408 add step 20000 70s
+adding 408 reached True new 195/197
+adders at 0.50: 8 of 8
+subtract B 401
+B seed 401 sub step 1 0s
+B seed 401 sub step 5000 18s
+B seed 401 sub step 10000 35s
+B seed 401 sub step 15000 52s
+B seed 401 sub step 20000 70s
+scramble C 401
+after shuffle 401 new 4/198 ord 0.0087
+C seed 401 sub step 1 0s
+C seed 401 sub step 5000 18s
+C seed 401 sub step 10000 35s
+C seed 401 sub step 15000 52s
+C seed 401 sub step 20000 70s
+subtract B 402
+B seed 402 sub step 1 0s
+B seed 402 sub step 5000 18s
+B seed 402 sub step 10000 36s
+B seed 402 sub step 15000 53s
+B seed 402 sub step 20000 70s
+scramble C 402
+after shuffle 402 new 7/197 ord 0.0016
+C seed 402 sub step 1 0s
+C seed 402 sub step 5000 18s
+C seed 402 sub step 10000 35s
+C seed 402 sub step 15000 52s
+C seed 402 sub step 20000 70s
+subtract B 403
+B seed 403 sub step 1 0s
+B seed 403 sub step 5000 18s
+B seed 403 sub step 10000 35s
+B seed 403 sub step 15000 53s
+B seed 403 sub step 20000 71s
+scramble C 403
+after shuffle 403 new 0/197 ord 0.0026
+C seed 403 sub step 1 0s
+C seed 403 sub step 5000 18s
+C seed 403 sub step 10000 35s
+C seed 403 sub step 15000 53s
+C seed 403 sub step 20000 71s
+subtract B 404
+B seed 404 sub step 1 0s
+B seed 404 sub step 5000 17s
+B seed 404 sub step 10000 35s
+B seed 404 sub step 15000 52s
+B seed 404 sub step 20000 70s
+scramble C 404
+after shuffle 404 new 2/193 ord 0.0050
+C seed 404 sub step 1 0s
+C seed 404 sub step 5000 17s
+C seed 404 sub step 10000 35s
+C seed 404 sub step 15000 52s
+C seed 404 sub step 20000 70s
+subtract B 405
+B seed 405 sub step 1 0s
+B seed 405 sub step 5000 17s
+B seed 405 sub step 10000 35s
+B seed 405 sub step 15000 52s
+B seed 405 sub step 20000 69s
+scramble C 405
+after shuffle 405 new 5/199 ord 0.0012
+C seed 405 sub step 1 0s
+C seed 405 sub step 5000 17s
+C seed 405 sub step 10000 35s
+C seed 405 sub step 15000 52s
+C seed 405 sub step 20000 69s
+subtract B 406
+B seed 406 sub step 1 0s
+B seed 406 sub step 5000 17s
+B seed 406 sub step 10000 35s
+B seed 406 sub step 15000 52s
+B seed 406 sub step 20000 70s
+scramble C 406
+after shuffle 406 new 4/197 ord 0.0015
+C seed 406 sub step 1 0s
+C seed 406 sub step 5000 18s
+C seed 406 sub step 10000 35s
+C seed 406 sub step 15000 53s
+C seed 406 sub step 20000 70s
+subtract B 407
+B seed 407 sub step 1 0s
+B seed 407 sub step 5000 18s
+B seed 407 sub step 10000 35s
+B seed 407 sub step 15000 53s
+B seed 407 sub step 20000 71s
+scramble C 407
+after shuffle 407 new 4/193 ord 0.0003
+C seed 407 sub step 1 0s
+C seed 407 sub step 5000 17s
+C seed 407 sub step 10000 35s
+C seed 407 sub step 15000 53s
+C seed 407 sub step 20000 71s
+subtract B 408
+B seed 408 sub step 1 0s
+B seed 408 sub step 5000 18s
+B seed 408 sub step 10000 35s
+B seed 408 sub step 15000 52s
+B seed 408 sub step 20000 69s
+scramble C 408
+after shuffle 408 new 8/197 ord 0.0015
+C seed 408 sub step 1 0s
+C seed 408 sub step 5000 18s
+C seed 408 sub step 10000 35s
+C seed 408 sub step 15000 53s
+C seed 408 sub step 20000 70s
+verdict {"mark1": "adding first helps, 8 of 8", "mark2": "no, 0 of 8", "mark3": "no, 0 of 8", "detail": [{"seed": 401, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.041237113402061855}, {"seed": 402, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.020833333333333332}, {"seed": 403, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.041666666666666664}, {"seed": 404, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.016304347826086956}, {"seed": 405, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.02040816326530612}, {"seed": 406, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.03125}, {"seed": 407, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.03260869565217391}, {"seed": 408, "B_earlier_than_A": true, "B_later_than_A": false, "B_earlier_than_C": false, "habit": false, "Pgap": -0.020833333333333332}]}
